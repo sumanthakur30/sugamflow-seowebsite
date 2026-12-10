@@ -173,6 +173,7 @@ function chromeNav(active) {
             <a href="/docs">Documentation</a>
             <a href="/faq">FAQ</a>
             <a href="/blog">Knowledge centre</a>
+            <a href="/testimonials">Testimonials</a>
             <a href="/security">Security</a>
           </div>
         </details>
@@ -183,6 +184,7 @@ function chromeNav(active) {
       </nav>
       <button class="sf-menu-btn" type="button" data-sf-menu aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
       <div class="sf-header__cta">
+        <a class="sf-btn sf-btn--ghost" href="https://wa.me/918800706662" rel="noopener noreferrer" target="_blank">WhatsApp</a>
         <a class="sf-btn sf-btn--ghost" href="/login">Sign in</a>
         <a class="sf-btn sf-btn--primary" href="/contact">Book a Demo</a>
       </div>
@@ -235,6 +237,7 @@ function chromeNav(active) {
         <a href="/docs">Documentation</a>
         <a href="/faq">FAQ</a>
         <a href="/blog">Knowledge centre</a>
+        <a href="/testimonials">Testimonials</a>
         <a href="/security">Security</a>
       </div>
     </details>
@@ -243,6 +246,7 @@ function chromeNav(active) {
     <a href="/clients-partners">Clients &amp; Partners</a>
     <a href="/about">About</a>
     <a href="/contact">Contact</a>
+    <a class="sf-btn sf-btn--ghost" href="https://wa.me/918800706662" rel="noopener noreferrer" target="_blank">WhatsApp</a>
     <a class="sf-btn sf-btn--primary" href="/contact">Book a Demo</a>
   </div>`;
 }
@@ -451,12 +455,59 @@ function chromeFooter() {
       <div><h3>Product</h3><a href="/features">Features</a><a href="/crm">CRM</a><a href="/insurance">Insurance</a><a href="/ca-cs-practice">CA &amp; CS</a><a href="/billing">Billing</a><a href="/inventory">Inventory</a><a href="/pricing">Pricing</a></div>
       <div><h3>Solutions</h3><a href="/medical-shop">Medical shop</a><a href="/pharmacy-software">Pharmacy</a><a href="/doctor-opd">Doctor OPD</a><a href="/pathology-lab">Pathology</a><a href="/polyclinic">Polyclinic</a><a href="/school-management">School</a><a href="/insurance">Insurance CRM</a><a href="/ca-cs-practice">CA &amp; CS Practice</a></div>
       <div><h3>Industries</h3><a href="/retail">Retail</a><a href="/automobile">Automobile</a><a href="/insurance">Insurance</a><a href="/field-force">Field force</a><a href="/blog/which-sugamflow-desk">Which desk to use</a></div>
-      <div><h3>Company</h3><a href="/about">About</a><a href="/clients-partners">Clients &amp; Partners</a><a href="/blog">Knowledge centre</a><a href="/contact">Contact</a><a href="/careers">Careers</a><a href="/login">Sign in</a></div>
+      <div><h3>Company</h3><a href="/about">About</a><a href="/clients-partners">Clients &amp; Partners</a><a href="/blog">Knowledge centre</a><a href="/testimonials">Testimonials</a><a href="/contact">Contact</a><a href="/careers">Careers</a><a href="/login">Sign in</a></div>
     </div>
     ${officesBlock()}
     <div class="sf-wrap sf-copy"><span>© 2026 SugamFlow ERP Solutions Pvt. Ltd.</span><nav class="sf-legal" aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a></nav></div>
   </footer>
   <script src="/assets/branding/public-site.js" defer></script>`;
+}
+
+function renderTestimonialsMain(faqHtml, relatedHtml) {
+  const config = JSON.parse(readFileSync(join(root, 'content/site-config.json'), 'utf8'));
+  const reviewUrl = escapeHtml(config.googleReviewUrl || '#');
+  const emailTpl = escapeHtml(
+    `Subject: Quick review request from SugamFlow\n\nHi {{name}},\n\nThank you for working with SugamFlow. If you are happy with the product, would you share a short Google review?\n\n${config.googleReviewUrl}\n\nThank you,\nSugamFlow team`
+  );
+  const waTpl = escapeHtml(
+    `Hi {{name}}, thanks for choosing SugamFlow. If you have a minute, a Google review helps other businesses: ${config.googleReviewUrl}`
+  );
+  return `<div class="sf-wrap" style="padding-bottom:2.5rem">
+    <p class="sf-note">Published customer reviews will appear here only after the team receives and approves real feedback. This page never invents names, quotes, or star ratings.</p>
+    <div class="sf-testimonial-empty" role="status">
+      <h2>Reviews coming soon</h2>
+      <p>No public testimonials are listed yet. When real reviews are approved, they will show here without fabricated AggregateRating markup.</p>
+      <div class="sf-cta-row" style="margin-top:1rem">
+        <a class="sf-btn sf-btn--primary" id="sf-google-review" href="${reviewUrl}" rel="noopener noreferrer" target="_blank" data-google-review-url="${reviewUrl}">Leave a Google Review</a>
+        <a class="sf-btn sf-btn--ghost" href="/contact">Contact the team</a>
+      </div>
+      <p class="sf-note" style="margin-top:.8rem">Replace the Google Review URL in <code>content/site-config.json</code> before promoting this button in campaigns.</p>
+    </div>
+    <section class="sf-section" style="padding-top:1.5rem">
+      <h2>Share feedback for moderation</h2>
+      <p>Submissions go to the existing public enquiry inbox (<code>POST /api/v1/public/directory/enquiries</code>) with a <code>TESTIMONIAL_FEEDBACK</code> tag. Admin path: Super Admin reviews directory enquiries, then publishes approved quotes manually onto this page. There is no self-serve star-rating schema.</p>
+      <form class="sf-card sf-dir__form" data-sf-lead data-source="TESTIMONIAL_FEEDBACK" data-status="sf-testimonial-status">
+        <label>I am writing as <select name="kind" required><option value="CLIENT">A client</option><option value="PARTNER">A partner</option></select></label>
+        <label>Organization <input name="organizationName" required maxlength="160"></label>
+        <label>Your name <input name="contactName" required maxlength="120"></label>
+        <label>Email <input name="email" type="email" required maxlength="160"></label>
+        <label>Phone <input name="phone" type="tel" maxlength="40" inputmode="tel"></label>
+        <label>Feedback <textarea name="message" required maxlength="1000" rows="4" placeholder="What worked well? What should improve?"></textarea></label>
+        <button class="sf-btn sf-btn--primary" type="submit">Send feedback</button>
+      </form>
+      <p id="sf-testimonial-status" role="status"></p>
+    </section>
+    <section class="sf-section">
+      <h2>Review request templates</h2>
+      <p>Copy these for email or WhatsApp. They do not send automatically.</p>
+      <label>Email template<textarea id="sf-tpl-email" rows="8" readonly>${emailTpl}</textarea></label>
+      <button type="button" class="sf-btn sf-btn--ghost" data-copy-template="#sf-tpl-email" data-label="Copy email template">Copy email template</button>
+      <label style="margin-top:1rem;display:block">WhatsApp template<textarea id="sf-tpl-wa" rows="4" readonly>${waTpl}</textarea></label>
+      <button type="button" class="sf-btn sf-btn--ghost" data-copy-template="#sf-tpl-wa" data-label="Copy WhatsApp template">Copy WhatsApp template</button>
+    </section>
+    <main class="sf-article">${faqHtml}${relatedHtml}</main>
+  </div>
+  <script src="/assets/branding/lead-capture.js" defer></script>`;
 }
 
 function renderCaCsMain(faqHtml, relatedHtml) {
@@ -615,6 +666,10 @@ function renderPage(page) {
     heroKicker = 'CA & CS PRACTICE';
     const relatedHtml = `<nav class="sf-related" aria-label="Related pages"><h2>Related pages</h2><ul>${links.map((link) => `<li><a href="${escapeHtml(link.path)}">${escapeHtml(link.label)}</a></li>`).join('')}</ul></nav>`;
     mainInner = renderCaCsMain(faq, relatedHtml);
+  } else if (page.path === '/testimonials') {
+    heroKicker = 'TESTIMONIALS';
+    const relatedHtml = `<nav class="sf-related" aria-label="Related pages"><h2>Related pages</h2><ul>${links.map((link) => `<li><a href="${escapeHtml(link.path)}">${escapeHtml(link.label)}</a></li>`).join('')}</ul></nav>`;
+    mainInner = renderTestimonialsMain(faq, relatedHtml);
   } else if (page.path === '/clients-partners') {
     heroKicker = 'DIRECTORY';
     mainInner = renderDirectoryMain(faq);

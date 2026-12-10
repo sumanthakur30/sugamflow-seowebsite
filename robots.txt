@@ -33,6 +33,7 @@ Allow: /crm
 Allow: /automobile
 Allow: /insurance
 Allow: /ca-cs-practice
+Allow: /testimonials
 Allow: /field-force$
 Allow: /clients-partners
 Allow: /modules

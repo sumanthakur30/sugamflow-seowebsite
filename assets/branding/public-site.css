@@ -486,6 +486,36 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   color: var(--muted);
   border-top: 1px solid var(--line);
 }
+.sf-testimonial-empty {
+  border: 1px dashed var(--line);
+  border-radius: var(--r);
+  padding: 1.4rem 1.3rem;
+  background: var(--paper);
+}
+.sf-testimonial-empty h2 { margin: 0 0 .45rem; font-size: 1.2rem; letter-spacing: -.02em; }
+.sf-testimonial-empty p { margin: 0; color: var(--ink-soft); }
+.sf-dir__form label,
+.sf-lead-form label { display: block; margin: .7rem 0 .35rem; font-weight: 650; font-size: .9rem; }
+.sf-dir__form input,
+.sf-dir__form select,
+.sf-dir__form textarea,
+.sf-lead-form input,
+.sf-lead-form select,
+.sf-lead-form textarea,
+.sf-testimonial-empty + * textarea,
+section textarea {
+  width: 100%;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: .7rem .8rem;
+  font: inherit;
+  background: #fff;
+}
+.sf-header__cta .sf-btn--ghost[href*="wa.me"] { display: none; }
+@media (min-width: 980px) {
+  .sf-header__cta .sf-btn--ghost[href*="wa.me"] { display: inline-flex; }
+}
 .sf-copy {
   margin-top: 2rem;
   padding-top: 1rem;

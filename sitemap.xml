@@ -186,6 +186,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sugamflow.com/testimonials</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sugamflow.com/blog/insurance-crm-policy-renewals</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sugamflow.com/blog/ca-cs-practice-management-software</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sugamflow.com/blog/sugamflow-noida-mumbai-offices</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sugamflow.com/clients-partners</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
