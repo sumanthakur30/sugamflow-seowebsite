@@ -40,10 +40,30 @@ function jsonLd(page) {
     {
       '@type': 'Organization',
       '@id': `${origin}/#organization`,
-      name: 'SugamFlow',
+      name: 'SugamFlow ERP Solutions Pvt. Ltd.',
+      alternateName: 'SugamFlow',
       url: `${origin}/`,
       email: 'career@sugamflow.com',
-      logo: `${origin}/assets/branding/sugamflow-logo.png`
+      telephone: '+91-8800706662',
+      logo: `${origin}/assets/branding/sugamflow-logo.png`,
+      address: [
+        {
+          '@type': 'PostalAddress',
+          streetAddress: 'F 836, Galaxy North Avenue 2, Sector 16C, Greater Noida',
+          addressLocality: 'Greater Noida',
+          addressRegion: 'Uttar Pradesh',
+          postalCode: '201301',
+          addressCountry: 'IN'
+        },
+        {
+          '@type': 'PostalAddress',
+          streetAddress: '703, Spaces 912, Above Fashion Factory, Mira Bhayendar Road, Mira Road (E)',
+          addressLocality: 'Thane',
+          addressRegion: 'Maharashtra',
+          postalCode: '401107',
+          addressCountry: 'IN'
+        }
+      ]
     },
     {
       '@type': 'WebSite',
@@ -128,6 +148,7 @@ function chromeNav(active) {
             <a href="/doctor-opd">Doctor OPD</a>
             <a href="/polyclinic">Polyclinic</a>
             <a href="/school-management">School ERP</a>
+            <a href="/insurance">Insurance CRM</a>
           </div>
         </details>
         <details class="sf-drop"><summary>Industries</summary>
@@ -138,6 +159,7 @@ function chromeNav(active) {
             <a href="/electronics">Electronics</a>
             <a href="/restaurant">Restaurant</a>
             <a href="/automobile">Automobile</a>
+            <a href="/insurance">Insurance</a>
             <a href="/field-force">Field force</a>
             <a href="/polyclinic">Clinics</a>
             <a href="/pathology-lab">Laboratory</a>
@@ -184,6 +206,7 @@ function chromeNav(active) {
         <a href="/doctor-opd">Doctor OPD</a>
         <a href="/polyclinic">Polyclinic</a>
         <a href="/school-management">School ERP</a>
+        <a href="/insurance">Insurance CRM</a>
       </div>
     </details>
     <details class="sf-drop">
@@ -195,6 +218,7 @@ function chromeNav(active) {
         <a href="/electronics">Electronics</a>
         <a href="/restaurant">Restaurant</a>
         <a href="/automobile">Automobile</a>
+        <a href="/insurance">Insurance</a>
         <a href="/field-force">Field force</a>
         <a href="/polyclinic">Clinics</a>
         <a href="/pathology-lab">Laboratory</a>
@@ -395,21 +419,71 @@ function renderCrmMain(faqHtml, relatedHtml) {
   </div>`;
 }
 
+function officesBlock() {
+  return `<div class="sf-wrap sf-offices" data-sf-offices>
+    <article class="sf-office">
+      <h3>Head office · Greater Noida</h3>
+      <p>SugamFlow ERP Solutions Pvt. Ltd.<br>F 836, Galaxy North Avenue 2, Sector 16C, Greater Noida, Gautam Budh Nagar, UP – 201301, India.</p>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=F+836+Galaxy+North+Avenue+2+Sector+16C+Greater+Noida+201301" rel="noopener noreferrer" target="_blank">Open in Maps</a>
+    </article>
+    <article class="sf-office">
+      <h3>Mumbai office</h3>
+      <p>703, Spaces 912, Above Fashion Factory, Mira Bhayendar Road, Mira Road (E), Thane, MH – 401107, India.</p>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=703+Spaces+912+Mira+Bhayendar+Road+Mira+Road+East+Thane+401107" rel="noopener noreferrer" target="_blank">Open in Maps</a>
+    </article>
+  </div>`;
+}
+
 function chromeFooter() {
   return `<footer class="sf-footer">
     <div class="sf-wrap sf-footer__grid">
       <div>
         <img src="/assets/branding/sugamflow-logo.png" alt="SugamFlow" width="120" height="32">
-        <p>One Flow. Every Business. Cloud software for Indian retail, healthcare and schools.</p>
+        <p class="sf-footer__legal">SugamFlow ERP Solutions Pvt. Ltd.</p>
+        <p>One Flow. Every Business. Cloud software for Indian retail, healthcare, schools, insurance desks, and professional practices.</p>
+        <a href="tel:+918800706662">+91 8800706662</a>
+        <a href="mailto:career@sugamflow.com">career@sugamflow.com</a>
       </div>
-      <div><h3>Product</h3><a href="/features">Features</a><a href="/crm">CRM</a><a href="/billing">Billing</a><a href="/inventory">Inventory</a><a href="/pricing">Pricing</a></div>
-      <div><h3>Solutions</h3><a href="/medical-shop">Medical shop</a><a href="/pharmacy-software">Pharmacy</a><a href="/doctor-opd">Doctor OPD</a><a href="/pathology-lab">Pathology</a><a href="/polyclinic">Polyclinic</a><a href="/school-management">School</a></div>
-      <div><h3>Industries</h3><a href="/retail">Retail</a><a href="/automobile">Automobile</a><a href="/field-force">Field force</a><a href="/blog/which-sugamflow-desk">Which desk to use</a></div>
+      <div><h3>Product</h3><a href="/features">Features</a><a href="/crm">CRM</a><a href="/insurance">Insurance</a><a href="/billing">Billing</a><a href="/inventory">Inventory</a><a href="/pricing">Pricing</a></div>
+      <div><h3>Solutions</h3><a href="/medical-shop">Medical shop</a><a href="/pharmacy-software">Pharmacy</a><a href="/doctor-opd">Doctor OPD</a><a href="/pathology-lab">Pathology</a><a href="/polyclinic">Polyclinic</a><a href="/school-management">School</a><a href="/insurance">Insurance CRM</a></div>
+      <div><h3>Industries</h3><a href="/retail">Retail</a><a href="/automobile">Automobile</a><a href="/insurance">Insurance</a><a href="/field-force">Field force</a><a href="/blog/which-sugamflow-desk">Which desk to use</a></div>
       <div><h3>Company</h3><a href="/about">About</a><a href="/clients-partners">Clients &amp; Partners</a><a href="/blog">Knowledge centre</a><a href="/contact">Contact</a><a href="/careers">Careers</a><a href="/login">Sign in</a></div>
     </div>
-    <div class="sf-wrap sf-copy"><span>© 2026 SugamFlow</span><nav class="sf-legal" aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a></nav></div>
+    ${officesBlock()}
+    <div class="sf-wrap sf-copy"><span>© 2026 SugamFlow ERP Solutions Pvt. Ltd.</span><nav class="sf-legal" aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a></nav></div>
   </footer>
   <script src="/assets/branding/public-site.js" defer></script>`;
+}
+
+function renderInsuranceMain(faqHtml, relatedHtml) {
+  const feats = [
+    { label: 'Policies', title: 'Policy book on CRM accounts', text: 'Create and maintain policies linked to clients (accounts/contacts). Statuses include draft, active, lapsed, cancelled, expired, and renewed. Activate a draft to open the renewal and commission path.' },
+    { label: 'Renewals', title: 'Renewal ladder and board', text: 'Track upcoming, due, and overdue renewals. Assign an agent, complete renewed or lapsed outcomes, and keep reminder offsets on the renewal window.' },
+    { label: 'Commission', title: 'Rules and payout ledger', text: 'Configure percentage rules by product type, auto-create pending commission entries on activate, and mark entries paid. No insurer payout gateway in this release.' },
+    { label: 'Motor', title: 'Vehicles and policy schedule', text: 'Motor Phase 1 adds a vehicle register with ownership history, policy–vehicle schedule lines (cover, IDV, premium line), and copy-on-renewal for successor policies. Product types include MOTOR and MOTOR_FLEET.' },
+    { label: 'Agents', title: 'Workflows that already exist', text: 'Owner/agent on policies and renewals, optional Issue-policy from a CRM lead (retail ERP convert stays separate), insurance insights when entitled, and optional renewal-reminder sequence enrollment.' },
+    { label: 'Honest limits', id: 'limits', title: 'What this page does not claim', text: 'No live insurer pricing feeds, no instant multi-insurer quote engine, and no shipped claims desk, OCR, or client portal. Those remain out of the verified CRM pack described here.' }
+  ]
+    .map(
+      (feat) =>
+        `<article class="sf-feat" id="${escapeHtml(feat.id || feat.label.toLowerCase())}"><span class="sf-feat__label">${escapeHtml(feat.label)}</span><h4>${escapeHtml(feat.title)}</h4><p>${escapeHtml(feat.text)}</p></article>`
+    )
+    .join('');
+  return `<div class="sf-wrap" style="padding-bottom:2.5rem">
+    <p class="sf-note">Features below are verified in SugamFlow CRM (insurance vertical + motor Phase 1). They are not a promise of insurer rate APIs.</p>
+    <div class="sf-cta-row" style="margin:0 0 1.4rem">
+      <a class="sf-btn sf-btn--primary" href="#policies">Explore features</a>
+      <a class="sf-btn sf-btn--ghost" href="/contact">Book a Demo</a>
+      <a class="sf-btn sf-btn--ghost" href="mailto:career@sugamflow.com">Contact</a>
+      <a class="sf-btn sf-btn--ghost" href="https://wa.me/918800706662" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+    </div>
+    <div class="sf-feat-grid">${feats}</div>
+    <div class="sf-flow" style="margin-top:1.6rem">
+      <p class="sf-flow__label">Typical agent path</p>
+      <ol class="sf-flow__list"><li>Open or create the client account</li><li>Add a vehicle when the risk is motor</li><li>Create a MOTOR draft policy and attach the schedule</li><li>Activate — renewal board and commission entry follow</li><li>Work renewals and mark commission paid</li></ol>
+    </div>
+    <main class="sf-article">${faqHtml}${relatedHtml}</main>
+  </div>`;
 }
 
 function renderDirectoryMain(faqHtml) {
@@ -491,6 +565,10 @@ function renderPage(page) {
     heroKicker = 'CRM';
     const relatedHtml = `<nav class="sf-related" aria-label="Related pages"><h2>Related pages</h2><ul>${links.map((link) => `<li><a href="${escapeHtml(link.path)}">${escapeHtml(link.label)}</a></li>`).join('')}</ul></nav>`;
     mainInner = renderCrmMain(faq, relatedHtml);
+  } else if (page.path === '/insurance') {
+    heroKicker = 'INSURANCE CRM';
+    const relatedHtml = `<nav class="sf-related" aria-label="Related pages"><h2>Related pages</h2><ul>${links.map((link) => `<li><a href="${escapeHtml(link.path)}">${escapeHtml(link.label)}</a></li>`).join('')}</ul></nav>`;
+    mainInner = renderInsuranceMain(faq, relatedHtml);
   } else if (page.path === '/clients-partners') {
     heroKicker = 'DIRECTORY';
     mainInner = renderDirectoryMain(faq);

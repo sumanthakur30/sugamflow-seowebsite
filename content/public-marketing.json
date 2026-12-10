@@ -85,11 +85,11 @@
     {
       "path": "/contact",
       "pageId": "contact",
-      "title": "Contact SugamFlow – Demo, Trial, and Support",
-      "description": "Request a SugamFlow demo or trial, or email the team. Cloud software for retail, clinic, lab, pharmacy, and school operations in India.",
-      "h1": "Contact SugamFlow",
-      "lead": "Use this page to reach the team for a demo, trial, careers, or product questions. We do not publish a public street address here because a registered office listing has not been confirmed for this site.",
-      "updated": "6 September 2026",
+      "title": "Contact SugamFlow | Demo, trial and offices in Noida & Mumbai",
+      "description": "Book a SugamFlow demo or reach the team at career@sugamflow.com or +91 8800706662. Head office in Greater Noida; Mumbai office in Mira Road. Cloud software for Indian businesses.",
+      "h1": "Talk to the team.",
+      "lead": "Demo, trial or a product question — one inbox and two offices in Greater Noida and Mumbai. Do not send patient or student records here.",
+      "updated": "10 December 2026",
       "schema": "webpage",
       "sitemap": true,
       "related": [
@@ -783,6 +783,37 @@
         {
           "question": "Is there an offline route planner?",
           "answer": "No. Beats are named areas with a state, city, and description. The service does not optimise a driving route and does not sync an offline queue."
+        }
+      ]
+    },
+    {
+      "path": "/insurance",
+      "pageId": "insurance",
+      "title": "Insurance CRM Software for Policies, Renewals & Motor | SugamFlow",
+      "description": "SugamFlow Insurance CRM covers policy books, renewal boards, commission ledgers, and motor vehicle schedules verified in the product. No live insurer pricing feeds. Book a demo from Greater Noida or Mumbai.",
+      "h1": "Insurance desks that match the CRM you can run today.",
+      "lead": "Policy book, renewals, commission, and motor Phase 1 vehicles — the same additive CRM pack agents use after entitlement. This page does not invent insurer rate APIs or a claims product.",
+      "updated": "10 December 2026",
+      "schema": "software",
+      "sitemap": true,
+      "related": [
+        { "path": "/crm", "label": "CRM software" },
+        { "path": "/automobile", "label": "Automobile workshop" },
+        { "path": "/contact", "label": "Book a demo" },
+        { "path": "/pricing", "label": "Pricing" }
+      ],
+      "faq": [
+        {
+          "question": "Does SugamFlow fetch live premiums from insurers?",
+          "answer": "No. Premium amounts on a policy are entered in the CRM. There is no live insurer pricing or multi-insurer quote engine on this page or in the verified CRM pack."
+        },
+        {
+          "question": "What motor insurance capabilities exist today?",
+          "answer": "Motor Phase 1 adds a vehicle register, ownership history, policy–vehicle schedule lines, MOTOR and MOTOR_FLEET product types, and copy-on-renewal for successor policies. Quotes comparison and claims desks are not shipped."
+        },
+        {
+          "question": "Can an agent work renewals and commission?",
+          "answer": "Yes. Entitled workspaces get Policies, Renewals, and Commission desks, plus optional insurance insights and renewal-reminder sequence enrollment. Retail ERP lead convert remains unchanged."
         }
       ]
     },
