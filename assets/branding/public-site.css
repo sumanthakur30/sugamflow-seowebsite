@@ -427,10 +427,45 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 .sf-footer { padding: 3rem 0 1.4rem; border-top: 1px solid var(--line); background: #fff; }
 .sf-footer__grid { display: grid; gap: 1.6rem; }
-@media (min-width: 800px) { .sf-footer__grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
+@media (min-width: 800px) { .sf-footer__grid { grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr; } }
 .sf-footer h3 { margin: 0 0 .6rem; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .sf-footer a, .sf-footer p { display: block; color: var(--ink-soft); text-decoration: none; margin: .32rem 0; font-size: .92rem; }
 .sf-footer a:hover { color: var(--green-deep); }
+.sf-footer__legal { font-weight: 700; color: var(--ink) !important; margin: .55rem 0 .2rem !important; }
+.sf-offices {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.6rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+@media (min-width: 800px) { .sf-offices { grid-template-columns: 1fr 1fr; } }
+.sf-office h3 {
+  margin: 0 0 .45rem;
+  font-size: .75rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.sf-office p { margin: 0 0 .45rem; color: var(--ink-soft); font-size: .9rem; line-height: 1.5; }
+.sf-office a { display: inline; color: var(--green-deep); font-weight: 700; font-size: .88rem; text-decoration: none; }
+.sf-office a:hover { text-decoration: underline; }
+.sf-cta-row { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; }
+.sf-contact-grid { display: grid; gap: 1rem; }
+@media (min-width: 800px) { .sf-contact-grid { grid-template-columns: 1fr 1fr; } }
+.sf-contact-card {
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  padding: 1.15rem 1.2rem;
+  background: var(--paper);
+}
+.sf-contact-card h2 { margin: 0 0 .55rem; font-size: 1.05rem; letter-spacing: -.02em; }
+.sf-contact-card p { margin: 0 0 .55rem; color: var(--ink-soft); font-size: .95rem; }
+.sf-contact-card a { color: var(--green-deep); font-weight: 700; text-decoration: none; }
+.sf-contact-card a:hover { text-decoration: underline; }
+.sf-contact-links { display: flex; flex-wrap: wrap; gap: .75rem 1.1rem; margin: .85rem 0 0; }
+.sf-contact-links a { font-weight: 750; color: var(--green-deep); text-decoration: none; }
+.sf-contact-links a:hover { text-decoration: underline; }
 .sf-copy {
   margin-top: 2rem;
   padding-top: 1rem;

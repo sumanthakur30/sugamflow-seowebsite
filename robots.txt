@@ -31,6 +31,7 @@ Allow: /terms
 Allow: /security
 Allow: /crm
 Allow: /automobile
+Allow: /insurance
 Allow: /field-force$
 Allow: /clients-partners
 Allow: /modules
