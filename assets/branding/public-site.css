@@ -466,6 +466,26 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .sf-contact-links { display: flex; flex-wrap: wrap; gap: .75rem 1.1rem; margin: .85rem 0 0; }
 .sf-contact-links a { font-weight: 750; color: var(--green-deep); text-decoration: none; }
 .sf-contact-links a:hover { text-decoration: underline; }
+.sf-shot-row {
+  display: grid;
+  gap: 1rem;
+  align-items: start;
+}
+@media (min-width: 900px) { .sf-shot-row { grid-template-columns: 1.6fr .9fr; } }
+.sf-shot {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: #fff;
+}
+.sf-shot img { display: block; width: 100%; height: auto; }
+.sf-shot figcaption {
+  padding: .65rem .85rem;
+  font-size: .82rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+}
 .sf-copy {
   margin-top: 2rem;
   padding-top: 1rem;

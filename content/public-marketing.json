@@ -799,6 +799,7 @@
       "related": [
         { "path": "/crm", "label": "CRM software" },
         { "path": "/automobile", "label": "Automobile workshop" },
+        { "path": "/ca-cs-practice", "label": "CA & CS Practice" },
         { "path": "/contact", "label": "Book a demo" },
         { "path": "/pricing", "label": "Pricing" }
       ],
@@ -814,6 +815,37 @@
         {
           "question": "Can an agent work renewals and commission?",
           "answer": "Yes. Entitled workspaces get Policies, Renewals, and Commission desks, plus optional insurance insights and renewal-reminder sequence enrollment. Retail ERP lead convert remains unchanged."
+        }
+      ]
+    },
+    {
+      "path": "/ca-cs-practice",
+      "pageId": "ca-cs-practice",
+      "title": "CA & CS Practice Management Software | SugamFlow CRM",
+      "description": "SugamFlow CA and CS Practice CRM covers Client Master, firm dashboards, work assignments, compliance, document vaults, and GST practice invoices verified in the product. Book a demo from Greater Noida or Mumbai.",
+      "h1": "Practice desks for CA and CS firms — built on CRM you can run today.",
+      "lead": "Clients, Client 360, work, compliance, docs, and practice invoices on the CA_CS_PRACTICE template. This page does not invent ROC filing automation or a finished client portal.",
+      "updated": "10 December 2026",
+      "schema": "software",
+      "sitemap": true,
+      "related": [
+        { "path": "/crm", "label": "CRM software" },
+        { "path": "/insurance", "label": "Insurance CRM" },
+        { "path": "/billing", "label": "GST billing" },
+        { "path": "/contact", "label": "Book a demo" }
+      ],
+      "faq": [
+        {
+          "question": "Is this the same as school compliance?",
+          "answer": "No. CA and CS practice compliance is a separate model inside CRM. School CBSE compliance lives on a different product path and is not reused here."
+        },
+        {
+          "question": "Can the firm raise GST invoices for clients?",
+          "answer": "Yes. Practice invoices support GST lines, firm letterhead print and PDF, and Bill To details from the client record. Retail shop billing remains a separate desk."
+        },
+        {
+          "question": "Is there a full client portal?",
+          "answer": "A portal foundation exists for linked client users. It is not marketed as a finished public portal with payment checkout or self-serve filing."
         }
       ]
     },

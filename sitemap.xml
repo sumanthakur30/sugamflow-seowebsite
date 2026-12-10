@@ -181,6 +181,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sugamflow.com/ca-cs-practice</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sugamflow.com/clients-partners</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
