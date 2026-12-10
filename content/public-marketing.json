@@ -1,11 +1,26 @@
 {
   "updated": "6 September 2026",
   "defaultRelated": [
-    { "path": "/features", "label": "SugamFlow features" },
-    { "path": "/pricing", "label": "Pricing and plans" },
-    { "path": "/faq", "label": "Frequently asked questions" },
-    { "path": "/docs", "label": "Public documentation" },
-    { "path": "/contact", "label": "Contact SugamFlow" }
+    {
+      "path": "/features",
+      "label": "SugamFlow features"
+    },
+    {
+      "path": "/pricing",
+      "label": "Pricing and plans"
+    },
+    {
+      "path": "/faq",
+      "label": "Frequently asked questions"
+    },
+    {
+      "path": "/docs",
+      "label": "Public documentation"
+    },
+    {
+      "path": "/contact",
+      "label": "Contact SugamFlow"
+    }
   ],
   "pages": [
     {
@@ -19,11 +34,26 @@
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/features", "label": "Platform features" },
-        { "path": "/field-force", "label": "Field force management" },
-        { "path": "/billing", "label": "GST billing" },
-        { "path": "/blog/which-sugamflow-desk", "label": "Which desk to use" },
-        { "path": "/contact", "label": "Book a demo" }
+        {
+          "path": "/features",
+          "label": "Platform features"
+        },
+        {
+          "path": "/field-force",
+          "label": "Field force management"
+        },
+        {
+          "path": "/billing",
+          "label": "GST billing"
+        },
+        {
+          "path": "/blog/which-sugamflow-desk",
+          "label": "Which desk to use"
+        },
+        {
+          "path": "/contact",
+          "label": "Book a demo"
+        }
       ],
       "faq": [
         {
@@ -43,7 +73,7 @@
     {
       "path": "/about",
       "pageId": "about",
-      "title": "About SugamFlow – Cloud Software for Indian Businesses",
+      "title": "About SugamFlow \u2013 Cloud Software for Indian Businesses",
       "description": "SugamFlow builds multi-tenant cloud software for shops, clinics, pathology labs, pharmacies, and schools. Learn who it is for and how to start.",
       "h1": "About SugamFlow",
       "lead": "SugamFlow is a SaaS platform designed to help businesses manage operations, billing, inventory, payments, customers, suppliers and reporting. SugamFlow supports multiple business categories including medical shops/pharmacies, pathology labs, doctors/OPD, polyclinics, retail and other configurable businesses.",
@@ -51,9 +81,18 @@
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/sugamflow", "label": "What is SugamFlow" },
-        { "path": "/features", "label": "SugamFlow features" },
-        { "path": "/contact", "label": "Contact SugamFlow" }
+        {
+          "path": "/sugamflow",
+          "label": "What is SugamFlow"
+        },
+        {
+          "path": "/features",
+          "label": "SugamFlow features"
+        },
+        {
+          "path": "/contact",
+          "label": "Contact SugamFlow"
+        }
       ],
       "sections": [
         {
@@ -88,13 +127,19 @@
       "title": "Contact SugamFlow | Demo, trial and offices in Noida & Mumbai",
       "description": "Book a SugamFlow demo or reach the team at career@sugamflow.com or +91 8800706662. Head office in Greater Noida; Mumbai office in Mira Road. Cloud software for Indian businesses.",
       "h1": "Talk to the team.",
-      "lead": "Demo, trial or a product question — one inbox and two offices in Greater Noida and Mumbai. Do not send patient or student records here.",
+      "lead": "Demo, trial or a product question \u2014 one inbox and two offices in Greater Noida and Mumbai. Do not send patient or student records here.",
       "updated": "10 December 2026",
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/pricing", "label": "Pricing and plans" },
-        { "path": "/faq", "label": "Frequently asked questions" }
+        {
+          "path": "/pricing",
+          "label": "Pricing and plans"
+        },
+        {
+          "path": "/faq",
+          "label": "Frequently asked questions"
+        }
       ],
       "sections": [
         {
@@ -127,7 +172,12 @@
       "updated": "6 September 2026",
       "schema": "webpage",
       "sitemap": true,
-      "related": [{ "path": "/security", "label": "Security and data handling" }],
+      "related": [
+        {
+          "path": "/security",
+          "label": "Security and data handling"
+        }
+      ],
       "sections": [
         {
           "heading": "Who this covers",
@@ -152,7 +202,7 @@
         {
           "heading": "Questions",
           "paragraphs": [
-            "Email career@sugamflow.com with the subject “Privacy”. If you are a patient or parent, contact the clinic or school that holds your record — SugamFlow does not publish those records on the marketing site."
+            "Email career@sugamflow.com with the subject \u201cPrivacy\u201d. If you are a patient or parent, contact the clinic or school that holds your record \u2014 SugamFlow does not publish those records on the marketing site."
           ]
         }
       ]
@@ -167,7 +217,12 @@
       "updated": "6 September 2026",
       "schema": "webpage",
       "sitemap": true,
-      "related": [{ "path": "/privacy", "label": "Privacy policy" }],
+      "related": [
+        {
+          "path": "/privacy",
+          "label": "Privacy policy"
+        }
+      ],
       "sections": [
         {
           "heading": "The service",
@@ -184,12 +239,14 @@
         {
           "heading": "Acceptable use",
           "paragraphs": [
-            "Do not attempt to access another tenant’s data, probe private APIs without authorization, publish patient or student information on public pages, or use the service for unlawful activity."
+            "Do not attempt to access another tenant\u2019s data, probe private APIs without authorization, publish patient or student information on public pages, or use the service for unlawful activity."
           ]
         },
         {
           "heading": "Contact",
-          "paragraphs": ["Questions about these terms: career@sugamflow.com."]
+          "paragraphs": [
+            "Questions about these terms: career@sugamflow.com."
+          ]
         }
       ]
     },
@@ -203,7 +260,12 @@
       "updated": "6 September 2026",
       "schema": "webpage",
       "sitemap": true,
-      "related": [{ "path": "/privacy", "label": "Privacy policy" }],
+      "related": [
+        {
+          "path": "/privacy",
+          "label": "Privacy policy"
+        }
+      ],
       "sections": [
         {
           "heading": "Tenant isolation",
@@ -225,7 +287,9 @@
         },
         {
           "heading": "Incident contact",
-          "paragraphs": ["Security questions: career@sugamflow.com with the subject “Security”."]
+          "paragraphs": [
+            "Security questions: career@sugamflow.com with the subject \u201cSecurity\u201d."
+          ]
         }
       ]
     },
@@ -234,18 +298,36 @@
       "pageId": "sugamflow",
       "title": "What is SugamFlow | Business & Healthcare Management Software",
       "description": "SugamFlow is a SaaS platform for Indian businesses to manage billing, inventory, payments, customers, suppliers and reporting across medical shops, labs, clinics, retail and schools.",
-      "h1": "SugamFlow — Business & Healthcare Management Software",
+      "h1": "SugamFlow \u2014 Business & Healthcare Management Software",
       "lead": "SugamFlow is a SaaS platform designed to help businesses manage operations, billing, inventory, payments, customers, suppliers and reporting. SugamFlow supports multiple business categories including medical shops/pharmacies, pathology labs, doctors/OPD, polyclinics, retail and other configurable businesses.",
       "updated": "6 September 2026",
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/medical-shop", "label": "Medical shop management software" },
-        { "path": "/pathology-lab", "label": "Pathology lab management software" },
-        { "path": "/doctor-opd", "label": "Doctor OPD management software" },
-        { "path": "/polyclinic", "label": "Polyclinic management software" },
-        { "path": "/retail", "label": "Retail shop management software" },
-        { "path": "/school-management", "label": "School management software" }
+        {
+          "path": "/medical-shop",
+          "label": "Medical shop management software"
+        },
+        {
+          "path": "/pathology-lab",
+          "label": "Pathology lab management software"
+        },
+        {
+          "path": "/doctor-opd",
+          "label": "Doctor OPD management software"
+        },
+        {
+          "path": "/polyclinic",
+          "label": "Polyclinic management software"
+        },
+        {
+          "path": "/retail",
+          "label": "Retail shop management software"
+        },
+        {
+          "path": "/school-management",
+          "label": "School management software"
+        }
       ],
       "sections": [
         {
@@ -263,7 +345,7 @@
         {
           "heading": "Supported business types",
           "paragraphs": [
-            "Configured business types in the product include retail-style shops, medical/pharmacy counters, pathology labs, polyclinics, hospitals (IPD where enabled), wholesale depots, auto-parts, and schools. Grocery and electronics shops typically run on the retail/shop catalog with GST and inventory. A dedicated restaurant table-and-KOT product is not released — see the restaurant page for the Coming Soon note."
+            "Configured business types in the product include retail-style shops, medical/pharmacy counters, pathology labs, polyclinics, hospitals (IPD where enabled), wholesale depots, auto-parts, and schools. Grocery and electronics shops typically run on the retail/shop catalog with GST and inventory. A dedicated restaurant table-and-KOT product is not released \u2014 see the restaurant page for the Coming Soon note."
           ]
         },
         {
@@ -281,19 +363,19 @@
         {
           "heading": "Pharmacy management",
           "paragraphs": [
-            "Medical shops and in-clinic pharmacies use medicine/product masters, batch stock, purchase, sales, GST billing, suppliers, customers, returns, expiry-oriented stock views, and a pharmacy dispense queue when the clinic module is on. Public marketing for this capability lives at Medical shop and Pharmacy software pages — the signed-in /pharmacy route remains a private application screen."
+            "Medical shops and in-clinic pharmacies use medicine/product masters, batch stock, purchase, sales, GST billing, suppliers, customers, returns, expiry-oriented stock views, and a pharmacy dispense queue when the clinic module is on. Public marketing for this capability lives at Medical shop and Pharmacy software pages \u2014 the signed-in /pharmacy route remains a private application screen."
           ]
         },
         {
           "heading": "Pathology lab management",
           "paragraphs": [
-            "Pathology tenants use booking, accession, department worklists, validation, report templates, and a patient report portal that requires an OTP for a specific shop — those portal URLs are noindex and are not listed on the sitemap."
+            "Pathology tenants use booking, accession, department worklists, validation, report templates, and a patient report portal that requires an OTP for a specific shop \u2014 those portal URLs are noindex and are not listed on the sitemap."
           ]
         },
         {
           "heading": "Doctor / OPD and polyclinic management",
           "paragraphs": [
-            "Doctors use today’s queue, consultation, and e-prescription. Reception books visits and can record a TPA memo on an encounter. Collect and due amounts stay on the existing billing path. Polyclinic tenants combine those desks with pharmacy and lab when those modules are enabled."
+            "Doctors use today\u2019s queue, consultation, and e-prescription. Reception books visits and can record a TPA memo on an encounter. Collect and due amounts stay on the existing billing path. Polyclinic tenants combine those desks with pharmacy and lab when those modules are enabled."
           ]
         },
         {
@@ -305,7 +387,7 @@
         {
           "heading": "Billing, GST, inventory, and payments",
           "paragraphs": [
-            "Billing creates invoices from the order/collect flow used in the live product. GST support includes invoice tax, GSTR-oriented summaries, and e-Invoice / e-Way workflows where the tenant has them configured — the product does not invent IRN numbers when a GSP is not connected. Inventory covers products, batches, locations, transfers, and near-expiry views. Payments support cash, online, partial/due, and split cash-plus-online on supported bills."
+            "Billing creates invoices from the order/collect flow used in the live product. GST support includes invoice tax, GSTR-oriented summaries, and e-Invoice / e-Way workflows where the tenant has them configured \u2014 the product does not invent IRN numbers when a GSP is not connected. Inventory covers products, batches, locations, transfers, and near-expiry views. Payments support cash, online, partial/due, and split cash-plus-online on supported bills."
           ]
         },
         {
@@ -345,17 +427,37 @@
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/crm", "label": "CRM software" },
-        { "path": "/billing", "label": "GST billing software" },
-        { "path": "/inventory", "label": "Inventory management software" },
-        { "path": "/blog/which-sugamflow-desk", "label": "Which desk to use" },
-        { "path": "/payments-software", "label": "Payments and split collection" },
-        { "path": "/ai", "label": "AI capabilities in SugamFlow" }
+        {
+          "path": "/crm",
+          "label": "CRM software"
+        },
+        {
+          "path": "/billing",
+          "label": "GST billing software"
+        },
+        {
+          "path": "/inventory",
+          "label": "Inventory management software"
+        },
+        {
+          "path": "/blog/which-sugamflow-desk",
+          "label": "Which desk to use"
+        },
+        {
+          "path": "/payments-software",
+          "label": "Payments and split collection"
+        },
+        {
+          "path": "/ai",
+          "label": "AI capabilities in SugamFlow"
+        }
       ],
       "sections": [
         {
           "heading": "Commerce and stock",
-          "paragraphs": ["Retail and pharmacy counters share the same operational spine."],
+          "paragraphs": [
+            "Retail and pharmacy counters share the same operational spine."
+          ],
           "bullets": [
             "Product catalog and barcode-assisted billing",
             "Stock, batches, expiry-oriented views, transfers, and purchase/GRN",
@@ -365,7 +467,9 @@
         },
         {
           "heading": "Healthcare desks",
-          "paragraphs": ["Enabled on clinic, lab, pharmacy, and hospital tenants."],
+          "paragraphs": [
+            "Enabled on clinic, lab, pharmacy, and hospital tenants."
+          ],
           "bullets": [
             "Reception and OPD encounters",
             "Doctor queue, consultation, and e-prescription",
@@ -392,15 +496,21 @@
       "path": "/pricing",
       "pageId": "pricing",
       "title": "SugamFlow Pricing | Plans and Modules",
-      "description": "SugamFlow plans are assigned per tenant with feature modules and limits. Request a demo for current commercial terms — this page does not invent prices.",
+      "description": "SugamFlow plans are assigned per tenant with feature modules and limits. Request a demo for current commercial terms \u2014 this page does not invent prices.",
       "h1": "Pricing and plans",
       "lead": "SugamFlow is sold as a subscribed SaaS workspace. Published rupee prices are not listed here because commercial terms are assigned per tenant and can change. Ask the team for a current quote.",
       "updated": "6 September 2026",
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/contact", "label": "Request a quote" },
-        { "path": "/features", "label": "SugamFlow features" }
+        {
+          "path": "/contact",
+          "label": "Request a quote"
+        },
+        {
+          "path": "/features",
+          "label": "SugamFlow features"
+        }
       ],
       "sections": [
         {
@@ -418,7 +528,7 @@
         {
           "heading": "What you are not seeing",
           "paragraphs": [
-            "This page does not display fake “starting at ₹X” figures, invented customer counts, or discount timers."
+            "This page does not display fake \u201cstarting at \u20b9X\u201d figures, invented customer counts, or discount timers."
           ]
         }
       ]
@@ -434,9 +544,18 @@
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/pharmacy-software", "label": "Pharmacy management software" },
-        { "path": "/inventory", "label": "Inventory and expiry tracking" },
-        { "path": "/billing", "label": "GST billing" }
+        {
+          "path": "/pharmacy-software",
+          "label": "Pharmacy management software"
+        },
+        {
+          "path": "/inventory",
+          "label": "Inventory and expiry tracking"
+        },
+        {
+          "path": "/billing",
+          "label": "GST billing"
+        }
       ],
       "sections": [
         {
@@ -454,7 +573,7 @@
         {
           "heading": "Sales, billing, and GST",
           "paragraphs": [
-            "Counter sales create orders and GST invoices from the selling price collected — the same amount the customer is asked to pay. Returns and dues follow the existing order/payment screens."
+            "Counter sales create orders and GST invoices from the selling price collected \u2014 the same amount the customer is asked to pay. Returns and dues follow the existing order/payment screens."
           ]
         },
         {
@@ -482,8 +601,14 @@
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/medical-shop", "label": "Medical shop management software" },
-        { "path": "/polyclinic", "label": "Polyclinic management software" }
+        {
+          "path": "/medical-shop",
+          "label": "Medical shop management software"
+        },
+        {
+          "path": "/polyclinic",
+          "label": "Polyclinic management software"
+        }
       ],
       "sections": [
         {
@@ -501,7 +626,7 @@
         {
           "heading": "What this is not",
           "paragraphs": [
-            "SugamFlow is not a public medicine-price comparison site and does not list another shop’s inventory to search engines."
+            "SugamFlow is not a public medicine-price comparison site and does not list another shop\u2019s inventory to search engines."
           ]
         }
       ]
@@ -512,13 +637,19 @@
       "title": "Pathology Lab Management Software | SugamFlow",
       "description": "SugamFlow pathology lab software for booking, accession, department worklists, report templates, payments and a private patient report portal.",
       "h1": "Pathology Lab Management Software",
-      "lead": "SugamFlow includes a pathology lab workspace for labs that book tests, move samples through accession and department worklists, and publish reports to a patient who already has a link and OTP — not to the open web.",
+      "lead": "SugamFlow includes a pathology lab workspace for labs that book tests, move samples through accession and department worklists, and publish reports to a patient who already has a link and OTP \u2014 not to the open web.",
       "updated": "6 September 2026",
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/polyclinic", "label": "Polyclinic and in-house lab" },
-        { "path": "/docs/pathology-lab", "label": "Pathology lab documentation" }
+        {
+          "path": "/polyclinic",
+          "label": "Polyclinic and in-house lab"
+        },
+        {
+          "path": "/docs/pathology-lab",
+          "label": "Pathology lab documentation"
+        }
       ],
       "sections": [
         {
@@ -547,13 +678,19 @@
       "title": "Doctor OPD Management Software | SugamFlow",
       "description": "SugamFlow doctor OPD software for reception visits, queue, consultation, e-prescription and visit-linked pharmacy or lab orders inside one tenant.",
       "h1": "Doctor OPD Management Software",
-      "lead": "SugamFlow gives clinic doctors a signed-in OPD desk: today’s queue, consultation, and e-prescription. It is staff software for a known tenant, not a public “find a doctor” marketplace.",
+      "lead": "SugamFlow gives clinic doctors a signed-in OPD desk: today\u2019s queue, consultation, and e-prescription. It is staff software for a known tenant, not a public \u201cfind a doctor\u201d marketplace.",
       "updated": "6 September 2026",
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/polyclinic", "label": "Polyclinic management software" },
-        { "path": "/docs/doctor-opd", "label": "Doctor OPD documentation" }
+        {
+          "path": "/polyclinic",
+          "label": "Polyclinic management software"
+        },
+        {
+          "path": "/docs/doctor-opd",
+          "label": "Doctor OPD documentation"
+        }
       ],
       "sections": [
         {
@@ -565,7 +702,7 @@
         {
           "heading": "Doctor desk",
           "paragraphs": [
-            "Doctors open today’s list, consultation, and prescription print/share. Optional WhatsApp reminder links use the existing wa.me pattern — there is no silent SMS blast from this website."
+            "Doctors open today\u2019s list, consultation, and prescription print/share. Optional WhatsApp reminder links use the existing wa.me pattern \u2014 there is no silent SMS blast from this website."
           ]
         },
         {
@@ -587,9 +724,18 @@
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/doctor-opd", "label": "Doctor OPD management software" },
-        { "path": "/pathology-lab", "label": "Pathology lab management software" },
-        { "path": "/pharmacy-software", "label": "Pharmacy management software" }
+        {
+          "path": "/doctor-opd",
+          "label": "Doctor OPD management software"
+        },
+        {
+          "path": "/pathology-lab",
+          "label": "Pathology lab management software"
+        },
+        {
+          "path": "/pharmacy-software",
+          "label": "Pharmacy management software"
+        }
       ],
       "sections": [
         {
@@ -617,9 +763,18 @@
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/grocery", "label": "Grocery shop software" },
-        { "path": "/electronics", "label": "Electronics shop software" },
-        { "path": "/billing", "label": "GST billing software" }
+        {
+          "path": "/grocery",
+          "label": "Grocery shop software"
+        },
+        {
+          "path": "/electronics",
+          "label": "Electronics shop software"
+        },
+        {
+          "path": "/billing",
+          "label": "GST billing software"
+        }
       ],
       "sections": [
         {
@@ -642,13 +797,19 @@
       "title": "Grocery Shop Management Software | SugamFlow",
       "description": "SugamFlow grocery counters use the retail shop workspace: fast GST billing, catalog, stock and supplier purchase. Not a separate consumer grocery app.",
       "h1": "Grocery shop management software",
-      "lead": "Grocery stores on SugamFlow typically use the retail/shop configuration — the same billing, catalog, stock, and GST tools — rather than a separate consumer grocery marketplace.",
+      "lead": "Grocery stores on SugamFlow typically use the retail/shop configuration \u2014 the same billing, catalog, stock, and GST tools \u2014 rather than a separate consumer grocery marketplace.",
       "updated": "6 September 2026",
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/retail", "label": "Retail shop management software" },
-        { "path": "/inventory", "label": "Inventory management software" }
+        {
+          "path": "/retail",
+          "label": "Retail shop management software"
+        },
+        {
+          "path": "/inventory",
+          "label": "Inventory management software"
+        }
       ],
       "sections": [
         {
@@ -660,7 +821,7 @@
         {
           "heading": "What is not a separate product",
           "paragraphs": [
-            "There is no standalone “SugamFlow Grocery” consumer app or public product catalog for shoppers. This page describes staff software for a grocery outlet."
+            "There is no standalone \u201cSugamFlow Grocery\u201d consumer app or public product catalog for shoppers. This page describes staff software for a grocery outlet."
           ]
         }
       ]
@@ -676,14 +837,20 @@
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/retail", "label": "Retail shop management software" },
-        { "path": "/ai", "label": "Assistive AI features" }
+        {
+          "path": "/retail",
+          "label": "Retail shop management software"
+        },
+        {
+          "path": "/ai",
+          "label": "Assistive AI features"
+        }
       ],
       "sections": [
         {
           "heading": "Counter and stock",
           "paragraphs": [
-            "Staff bill GST invoices, keep product masters, and receive purchase. Serial/IMEI handling depends on how that shop’s catalog is set up — this page does not invent a warranty-OEM network that is not in the product."
+            "Staff bill GST invoices, keep product masters, and receive purchase. Serial/IMEI handling depends on how that shop\u2019s catalog is set up \u2014 this page does not invent a warranty-OEM network that is not in the product."
           ]
         },
         {
@@ -706,8 +873,14 @@
       "comingSoon": true,
       "sitemap": true,
       "related": [
-        { "path": "/retail", "label": "Retail billing available today" },
-        { "path": "/contact", "label": "Ask about restaurant plans" }
+        {
+          "path": "/retail",
+          "label": "Retail billing available today"
+        },
+        {
+          "path": "/contact",
+          "label": "Ask about restaurant plans"
+        }
       ],
       "sections": [
         {
@@ -735,10 +908,22 @@
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/crm", "label": "CRM desk" },
-        { "path": "/billing", "label": "GST billing" },
-        { "path": "/inventory", "label": "Inventory" },
-        { "path": "/contact", "label": "Book a demo" }
+        {
+          "path": "/crm",
+          "label": "CRM desk"
+        },
+        {
+          "path": "/billing",
+          "label": "GST billing"
+        },
+        {
+          "path": "/inventory",
+          "label": "Inventory"
+        },
+        {
+          "path": "/contact",
+          "label": "Book a demo"
+        }
       ],
       "faq": [
         {
@@ -766,10 +951,22 @@
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/crm", "label": "CRM software" },
-        { "path": "/billing", "label": "GST billing" },
-        { "path": "/blog/which-sugamflow-desk", "label": "Which desk to use" },
-        { "path": "/contact", "label": "Book a demo" }
+        {
+          "path": "/crm",
+          "label": "CRM software"
+        },
+        {
+          "path": "/billing",
+          "label": "GST billing"
+        },
+        {
+          "path": "/blog/which-sugamflow-desk",
+          "label": "Which desk to use"
+        },
+        {
+          "path": "/contact",
+          "label": "Book a demo"
+        }
       ],
       "faq": [
         {
@@ -792,16 +989,31 @@
       "title": "Insurance CRM Software for Policies, Renewals & Motor | SugamFlow",
       "description": "SugamFlow Insurance CRM covers policy books, renewal boards, commission ledgers, and motor vehicle schedules verified in the product. No live insurer pricing feeds. Book a demo from Greater Noida or Mumbai.",
       "h1": "Insurance desks that match the CRM you can run today.",
-      "lead": "Policy book, renewals, commission, and motor Phase 1 vehicles — the same additive CRM pack agents use after entitlement. This page does not invent insurer rate APIs or a claims product.",
+      "lead": "Policy book, renewals, commission, and motor Phase 1 vehicles \u2014 the same additive CRM pack agents use after entitlement. This page does not invent insurer rate APIs or a claims product.",
       "updated": "10 December 2026",
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/crm", "label": "CRM software" },
-        { "path": "/automobile", "label": "Automobile workshop" },
-        { "path": "/ca-cs-practice", "label": "CA & CS Practice" },
-        { "path": "/contact", "label": "Book a demo" },
-        { "path": "/pricing", "label": "Pricing" }
+        {
+          "path": "/crm",
+          "label": "CRM software"
+        },
+        {
+          "path": "/automobile",
+          "label": "Automobile workshop"
+        },
+        {
+          "path": "/ca-cs-practice",
+          "label": "CA & CS Practice"
+        },
+        {
+          "path": "/contact",
+          "label": "Book a demo"
+        },
+        {
+          "path": "/pricing",
+          "label": "Pricing"
+        }
       ],
       "faq": [
         {
@@ -810,7 +1022,7 @@
         },
         {
           "question": "What motor insurance capabilities exist today?",
-          "answer": "Motor Phase 1 adds a vehicle register, ownership history, policy–vehicle schedule lines, MOTOR and MOTOR_FLEET product types, and copy-on-renewal for successor policies. Quotes comparison and claims desks are not shipped."
+          "answer": "Motor Phase 1 adds a vehicle register, ownership history, policy\u2013vehicle schedule lines, MOTOR and MOTOR_FLEET product types, and copy-on-renewal for successor policies. Quotes comparison and claims desks are not shipped."
         },
         {
           "question": "Can an agent work renewals and commission?",
@@ -823,16 +1035,28 @@
       "pageId": "ca-cs-practice",
       "title": "CA & CS Practice Management Software | SugamFlow CRM",
       "description": "SugamFlow CA and CS Practice CRM covers Client Master, firm dashboards, work assignments, compliance, document vaults, and GST practice invoices verified in the product. Book a demo from Greater Noida or Mumbai.",
-      "h1": "Practice desks for CA and CS firms — built on CRM you can run today.",
+      "h1": "Practice desks for CA and CS firms \u2014 built on CRM you can run today.",
       "lead": "Clients, Client 360, work, compliance, docs, and practice invoices on the CA_CS_PRACTICE template. This page does not invent ROC filing automation or a finished client portal.",
       "updated": "10 December 2026",
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/crm", "label": "CRM software" },
-        { "path": "/insurance", "label": "Insurance CRM" },
-        { "path": "/billing", "label": "GST billing" },
-        { "path": "/contact", "label": "Book a demo" }
+        {
+          "path": "/crm",
+          "label": "CRM software"
+        },
+        {
+          "path": "/insurance",
+          "label": "Insurance CRM"
+        },
+        {
+          "path": "/billing",
+          "label": "GST billing"
+        },
+        {
+          "path": "/contact",
+          "label": "Book a demo"
+        }
       ],
       "faq": [
         {
@@ -850,6 +1074,155 @@
       ]
     },
     {
+      "path": "/testimonials",
+      "pageId": "testimonials",
+      "title": "Customer Testimonials | SugamFlow",
+      "description": "SugamFlow publishes only approved real customer feedback. No fabricated names or star ratings. Leave a Google review or send moderated feedback from Greater Noida and Mumbai offices.",
+      "h1": "Real reviews only \u2014 when they are ready.",
+      "lead": "This page is a placeholder for approved testimonials. It will not invent quotes, names, or AggregateRating schema.",
+      "updated": "10 December 2026",
+      "schema": "webpage",
+      "sitemap": true,
+      "related": [
+        {
+          "path": "/clients-partners",
+          "label": "Clients and partners"
+        },
+        {
+          "path": "/contact",
+          "label": "Contact"
+        },
+        {
+          "path": "/about",
+          "label": "About"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Why are there no reviews listed?",
+          "answer": "SugamFlow only publishes feedback after approval. Until then the page stays empty rather than inventing testimonials."
+        },
+        {
+          "question": "Does the feedback form create a public rating?",
+          "answer": "No. It stores an enquiry for the team. Approved quotes may be published later without fabricating star ratings."
+        }
+      ]
+    },
+    {
+      "path": "/blog/insurance-crm-policy-renewals",
+      "pageId": "blog-insurance-crm",
+      "title": "Insurance CRM outline: policies, renewals, commission | SugamFlow",
+      "description": "Outline for a SugamFlow knowledge article on Insurance CRM policy books, renewal boards, and commission ledgers \u2014 verified product capabilities only, no live insurer pricing claims.",
+      "h1": "Outline: Insurance CRM for policy and renewal desks",
+      "lead": "Article outline for editors. Expand with screenshots and customer language after legal review. Do not add live insurer rate claims.",
+      "updated": "10 December 2026",
+      "schema": "article",
+      "sitemap": true,
+      "related": [
+        {
+          "path": "/insurance",
+          "label": "Insurance CRM"
+        },
+        {
+          "path": "/crm",
+          "label": "CRM"
+        },
+        {
+          "path": "/blog",
+          "label": "Knowledge centre"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Draft outline",
+          "paragraphs": [
+            "1) Who needs a policy book vs a spreadsheet. 2) Renewal ladder and agent assignment. 3) Commission pending to paid. 4) Motor Phase 1 vehicle schedule. 5) What is not shipped (live insurer pricing, claims desk)."
+          ],
+          "bullets": [
+            "Target keywords: insurance CRM India, policy renewal software, motor insurance CRM",
+            "Local angle: demos from Greater Noida and Mumbai offices",
+            "CTA: Book a Demo \u2192 /contact"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/blog/ca-cs-practice-management-software",
+      "pageId": "blog-ca-cs",
+      "title": "CA & CS practice management outline | SugamFlow",
+      "description": "Outline for a SugamFlow article on CA and CS practice CRM: clients, compliance work, documents, and GST practice invoices verified in the product.",
+      "h1": "Outline: CA and CS practice desks on SugamFlow CRM",
+      "lead": "Editor outline only. Keep claims aligned with the CA_CS_PRACTICE template and avoid ROC filing automation language.",
+      "updated": "10 December 2026",
+      "schema": "article",
+      "sitemap": true,
+      "related": [
+        {
+          "path": "/ca-cs-practice",
+          "label": "CA & CS Practice"
+        },
+        {
+          "path": "/crm",
+          "label": "CRM"
+        },
+        {
+          "path": "/blog",
+          "label": "Knowledge centre"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Draft outline",
+          "paragraphs": [
+            "1) Client Master and Client 360. 2) Firm dashboard panels. 3) Work assignments and retainership. 4) Document vault. 5) Practice GST invoices with letterhead. 6) Honest limits: portal foundation vs finished portal."
+          ],
+          "bullets": [
+            "Target keywords: CA practice management software, CS firm CRM, GST invoice for CA firm",
+            "Local SEO: Greater Noida, Mumbai Mira Road",
+            "CTA: Book a Demo \u2192 /contact"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/blog/sugamflow-noida-mumbai-offices",
+      "pageId": "blog-offices",
+      "title": "SugamFlow offices in Greater Noida and Mumbai | outline",
+      "description": "Outline for a local SEO article about SugamFlow ERP Solutions Pvt. Ltd. offices in Greater Noida and Mira Road, Mumbai, with demo contact details.",
+      "h1": "Outline: Meet SugamFlow in Greater Noida and Mumbai",
+      "lead": "Local landing outline. Use confirmed addresses only. Phone +91 8800706662 and career@sugamflow.com.",
+      "updated": "10 December 2026",
+      "schema": "article",
+      "sitemap": true,
+      "related": [
+        {
+          "path": "/contact",
+          "label": "Contact"
+        },
+        {
+          "path": "/about",
+          "label": "About"
+        },
+        {
+          "path": "/blog",
+          "label": "Knowledge centre"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Draft outline",
+          "paragraphs": [
+            "1) Head office address in Sector 16C Greater Noida. 2) Mumbai office at Spaces 912, Mira Road. 3) How to book a demo. 4) Product verticals available for demos (retail, clinic, insurance CRM, CA/CS practice)."
+          ],
+          "bullets": [
+            "Local keywords: business software Greater Noida, CRM software Mumbai Mira Road",
+            "Maps links from the Contact page",
+            "No fabricated customer reviews in this article"
+          ]
+        }
+      ]
+    },
+    {
       "path": "/clients-partners",
       "pageId": "clients-partners",
       "title": "Clients and Partners | SugamFlow",
@@ -860,8 +1233,14 @@
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/automobile", "label": "Automobile" },
-        { "path": "/contact", "label": "Contact" }
+        {
+          "path": "/automobile",
+          "label": "Automobile"
+        },
+        {
+          "path": "/contact",
+          "label": "Contact"
+        }
       ],
       "faq": [
         {
@@ -885,9 +1264,18 @@
       "schema": "software",
       "sitemap": true,
       "related": [
-        { "path": "/docs/school-management", "label": "School documentation" },
-        { "path": "/blog/which-sugamflow-desk", "label": "Which desk to use" },
-        { "path": "/pricing", "label": "Plans and modules" }
+        {
+          "path": "/docs/school-management",
+          "label": "School documentation"
+        },
+        {
+          "path": "/blog/which-sugamflow-desk",
+          "label": "Which desk to use"
+        },
+        {
+          "path": "/pricing",
+          "label": "Plans and modules"
+        }
       ],
       "sections": [
         {
@@ -899,7 +1287,7 @@
         {
           "heading": "Same platform, different workspace",
           "paragraphs": [
-            "Staff still authenticate through the platform login model. School website CMS, when assigned, is a platform Website module — not a second identity product."
+            "Staff still authenticate through the platform login model. School website CMS, when assigned, is a platform Website module \u2014 not a second identity product."
           ]
         }
       ]
@@ -915,8 +1303,14 @@
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/payments-software", "label": "Payments and split collection" },
-        { "path": "/docs/billing", "label": "Billing documentation" }
+        {
+          "path": "/payments-software",
+          "label": "Payments and split collection"
+        },
+        {
+          "path": "/docs/billing",
+          "label": "Billing documentation"
+        }
       ],
       "sections": [
         {
@@ -928,7 +1322,7 @@
         {
           "heading": "Compliance screens",
           "paragraphs": [
-            "Tenants that enable them get GSTR-oriented summaries, reconciliation helpers, and e-Invoice / e-Way workflows. Push to a GSP is refused when the GSP base URL is not configured — that is intentional."
+            "Tenants that enable them get GSTR-oriented summaries, reconciliation helpers, and e-Invoice / e-Way workflows. Push to a GSP is refused when the GSP base URL is not configured \u2014 that is intentional."
           ]
         }
       ]
@@ -944,11 +1338,26 @@
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/retail", "label": "Retail shop software" },
-        { "path": "/billing", "label": "GST billing" },
-        { "path": "/medical-shop", "label": "Medical shop inventory" },
-        { "path": "/docs/inventory", "label": "Inventory documentation" },
-        { "path": "/blog/which-sugamflow-desk", "label": "Which desk to use" }
+        {
+          "path": "/retail",
+          "label": "Retail shop software"
+        },
+        {
+          "path": "/billing",
+          "label": "GST billing"
+        },
+        {
+          "path": "/medical-shop",
+          "label": "Medical shop inventory"
+        },
+        {
+          "path": "/docs/inventory",
+          "label": "Inventory documentation"
+        },
+        {
+          "path": "/blog/which-sugamflow-desk",
+          "label": "Which desk to use"
+        }
       ],
       "sections": [
         {
@@ -960,7 +1369,7 @@
         {
           "heading": "Public site boundary",
           "paragraphs": [
-            "No shop’s live stock file is published here. Search engines only see this description."
+            "No shop\u2019s live stock file is published here. Search engines only see this description."
           ]
         }
       ]
@@ -976,8 +1385,14 @@
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/billing", "label": "GST billing software" },
-        { "path": "/docs/payments", "label": "Payments documentation" }
+        {
+          "path": "/billing",
+          "label": "GST billing software"
+        },
+        {
+          "path": "/docs/payments",
+          "label": "Payments documentation"
+        }
       ],
       "sections": [
         {
@@ -998,21 +1413,27 @@
       "path": "/business-reports",
       "pageId": "business-reports",
       "title": "Business Reports | SugamFlow",
-      "description": "SugamFlow provides owner dashboards and operational reports after sign-in. This public page explains the categories — it does not publish customer data.",
+      "description": "SugamFlow provides owner dashboards and operational reports after sign-in. This public page explains the categories \u2014 it does not publish customer data.",
       "h1": "Business reports",
       "lead": "SugamFlow includes owner dashboards, sales analysis, stock reports, and healthcare operational lists. They require a staff login. The application path /reports is disallowed for crawlers.",
       "updated": "6 September 2026",
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/features", "label": "SugamFlow features" },
-        { "path": "/docs/reports", "label": "Reports documentation" }
+        {
+          "path": "/features",
+          "label": "SugamFlow features"
+        },
+        {
+          "path": "/docs/reports",
+          "label": "Reports documentation"
+        }
       ],
       "sections": [
         {
           "heading": "Report categories",
           "paragraphs": [
-            "Typical signed-in reports cover sales, GST summaries, stock ageing/near-expiry, party dues, and clinic/lab operational queues. Exact menus follow the tenant’s modules and the user’s role."
+            "Typical signed-in reports cover sales, GST summaries, stock ageing/near-expiry, party dues, and clinic/lab operational queues. Exact menus follow the tenant\u2019s modules and the user\u2019s role."
           ]
         }
       ]
@@ -1028,8 +1449,14 @@
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/docs/ai", "label": "AI documentation" },
-        { "path": "/inventory", "label": "Inventory management" }
+        {
+          "path": "/docs/ai",
+          "label": "AI documentation"
+        },
+        {
+          "path": "/inventory",
+          "label": "Inventory management"
+        }
       ],
       "sections": [
         {
@@ -1057,8 +1484,14 @@
       "schema": "faq",
       "sitemap": true,
       "related": [
-        { "path": "/docs/faq", "label": "Documentation FAQ" },
-        { "path": "/sugamflow", "label": "What is SugamFlow" }
+        {
+          "path": "/docs/faq",
+          "label": "Documentation FAQ"
+        },
+        {
+          "path": "/sugamflow",
+          "label": "What is SugamFlow"
+        }
       ],
       "sections": [
         {
@@ -1150,14 +1583,25 @@
       "schema": "docs",
       "sitemap": true,
       "related": [
-        { "path": "/docs/overview", "label": "Overview" },
-        { "path": "/docs/business-types", "label": "Business types" },
-        { "path": "/docs/faq", "label": "Documentation FAQ" }
+        {
+          "path": "/docs/overview",
+          "label": "Overview"
+        },
+        {
+          "path": "/docs/business-types",
+          "label": "Business types"
+        },
+        {
+          "path": "/docs/faq",
+          "label": "Documentation FAQ"
+        }
       ],
       "sections": [
         {
           "heading": "Contents",
-          "paragraphs": ["Start with overview, then open the topic that matches your business."],
+          "paragraphs": [
+            "Start with overview, then open the topic that matches your business."
+          ],
           "bullets": [
             "Overview and business types",
             "Medical shop, pharmacy, pathology lab, doctor OPD, polyclinic, retail",
@@ -1170,14 +1614,19 @@
     {
       "path": "/docs/overview",
       "pageId": "docs-overview",
-      "title": "SugamFlow Docs – Overview",
+      "title": "SugamFlow Docs \u2013 Overview",
       "description": "Overview of the SugamFlow public documentation: SaaS workspace, tenant isolation, and which pages are public versus signed-in.",
       "h1": "Documentation overview",
       "lead": "SugamFlow is browser-based SaaS. Public pages explain the product. The application after login is private.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/docs/business-types", "label": "Business types" }],
+      "related": [
+        {
+          "path": "/docs/business-types",
+          "label": "Business types"
+        }
+      ],
       "sections": [
         {
           "heading": "Public versus private",
@@ -1190,14 +1639,19 @@
     {
       "path": "/docs/business-types",
       "pageId": "docs-business-types",
-      "title": "SugamFlow Docs – Business Types",
+      "title": "SugamFlow Docs \u2013 Business Types",
       "description": "Business types configured in SugamFlow: retail, medical/pharmacy, pathology, polyclinic, hospital, wholesale, auto-parts and school.",
       "h1": "Business types",
-      "lead": "A tenant’s business type plus plan modules decide which menus appear. Grocery and electronics usually use the shop/retail configuration.",
+      "lead": "A tenant\u2019s business type plus plan modules decide which menus appear. Grocery and electronics usually use the shop/retail configuration.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/docs/medical-shop", "label": "Medical shop docs" }],
+      "related": [
+        {
+          "path": "/docs/medical-shop",
+          "label": "Medical shop docs"
+        }
+      ],
       "sections": [
         {
           "heading": "Configured types",
@@ -1210,14 +1664,19 @@
     {
       "path": "/docs/medical-shop",
       "pageId": "docs-medical-shop",
-      "title": "SugamFlow Docs – Medical Shop",
+      "title": "SugamFlow Docs \u2013 Medical Shop",
       "description": "Operator notes for SugamFlow medical shop: catalog, stock, purchase, GST billing and collections.",
       "h1": "Medical shop documentation",
       "lead": "Operator-facing summary of the medical shop workspace. See also the public medical shop landing page.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/medical-shop", "label": "Medical shop landing page" }],
+      "related": [
+        {
+          "path": "/medical-shop",
+          "label": "Medical shop landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "Daily work",
@@ -1230,14 +1689,19 @@
     {
       "path": "/docs/pharmacy",
       "pageId": "docs-pharmacy",
-      "title": "SugamFlow Docs – Pharmacy",
+      "title": "SugamFlow Docs \u2013 Pharmacy",
       "description": "How SugamFlow pharmacy counters and in-clinic dispense queues work. The /pharmacy app route is private.",
       "h1": "Pharmacy documentation",
       "lead": "Retail medical shops and in-clinic pharmacies share stock and billing; clinic pharmacies also have a dispense queue.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/pharmacy-software", "label": "Pharmacy landing page" }],
+      "related": [
+        {
+          "path": "/pharmacy-software",
+          "label": "Pharmacy landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "App route",
@@ -1250,14 +1714,19 @@
     {
       "path": "/docs/pathology-lab",
       "pageId": "docs-pathology-lab",
-      "title": "SugamFlow Docs – Pathology Lab",
+      "title": "SugamFlow Docs \u2013 Pathology Lab",
       "description": "Pathology lab documentation: booking, worklists, reports and private patient portal.",
       "h1": "Pathology lab documentation",
       "lead": "LIS-style screens live under signed-in /path-lab paths. Reports are not on the sitemap.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/pathology-lab", "label": "Pathology lab landing page" }],
+      "related": [
+        {
+          "path": "/pathology-lab",
+          "label": "Pathology lab landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "Portal",
@@ -1270,14 +1739,19 @@
     {
       "path": "/docs/doctor-opd",
       "pageId": "docs-doctor-opd",
-      "title": "SugamFlow Docs – Doctor OPD",
+      "title": "SugamFlow Docs \u2013 Doctor OPD",
       "description": "Doctor OPD documentation: reception encounters, queue, consultation and e-prescription.",
       "h1": "Doctor OPD documentation",
       "lead": "OPD is a staff desk. /doctor/ application paths are noindex.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/doctor-opd", "label": "Doctor OPD landing page" }],
+      "related": [
+        {
+          "path": "/doctor-opd",
+          "label": "Doctor OPD landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "Visits",
@@ -1290,14 +1764,19 @@
     {
       "path": "/docs/polyclinic",
       "pageId": "docs-polyclinic",
-      "title": "SugamFlow Docs – Polyclinic",
+      "title": "SugamFlow Docs \u2013 Polyclinic",
       "description": "Polyclinic documentation: combined reception, OPD, pharmacy and lab in one tenant.",
       "h1": "Polyclinic documentation",
       "lead": "Enable clinic, pharmacy, and lab modules on the same tenant so desks share the customer/patient record.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/polyclinic", "label": "Polyclinic landing page" }],
+      "related": [
+        {
+          "path": "/polyclinic",
+          "label": "Polyclinic landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "Hospital add-on",
@@ -1310,122 +1789,169 @@
     {
       "path": "/docs/retail",
       "pageId": "docs-retail",
-      "title": "SugamFlow Docs – Retail",
+      "title": "SugamFlow Docs \u2013 Retail",
       "description": "Retail documentation: POS billing, stock, purchase and GST.",
       "h1": "Retail documentation",
       "lead": "Retail is the default shop configuration for general trade.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/retail", "label": "Retail landing page" }],
+      "related": [
+        {
+          "path": "/retail",
+          "label": "Retail landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "Modules",
-          "paragraphs": ["Orders, products, stocks, purchase, and finance screens appear based on plan and role."]
+          "paragraphs": [
+            "Orders, products, stocks, purchase, and finance screens appear based on plan and role."
+          ]
         }
       ]
     },
     {
       "path": "/docs/billing",
       "pageId": "docs-billing",
-      "title": "SugamFlow Docs – Billing",
+      "title": "SugamFlow Docs \u2013 Billing",
       "description": "Billing documentation: collect amount equals invoice, GST, print and share.",
       "h1": "Billing documentation",
       "lead": "Amount payable on screen, in print, and in stored collect should match. Do not expect invented IRN values.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/billing", "label": "GST billing landing page" }],
+      "related": [
+        {
+          "path": "/billing",
+          "label": "GST billing landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "GST",
-          "paragraphs": ["Tax follows tenant GST setup. e-Invoice requires a configured GSP endpoint."]
+          "paragraphs": [
+            "Tax follows tenant GST setup. e-Invoice requires a configured GSP endpoint."
+          ]
         }
       ]
     },
     {
       "path": "/docs/inventory",
       "pageId": "docs-inventory",
-      "title": "SugamFlow Docs – Inventory",
+      "title": "SugamFlow Docs \u2013 Inventory",
       "description": "Inventory documentation: products, batches, GRN, transfers and expiry views.",
       "h1": "Inventory documentation",
-      "lead": "Stock changes happen only after staff confirm — OCR drafts do not auto-post.",
+      "lead": "Stock changes happen only after staff confirm \u2014 OCR drafts do not auto-post.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/inventory", "label": "Inventory landing page" }],
+      "related": [
+        {
+          "path": "/inventory",
+          "label": "Inventory landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "Safety",
-          "paragraphs": ["If AI/OCR is unavailable, inventory stays unchanged."]
+          "paragraphs": [
+            "If AI/OCR is unavailable, inventory stays unchanged."
+          ]
         }
       ]
     },
     {
       "path": "/docs/payments",
       "pageId": "docs-payments",
-      "title": "SugamFlow Docs – Payments",
+      "title": "SugamFlow Docs \u2013 Payments",
       "description": "Payments documentation: cash, online, due and split collection. App /payments is private.",
       "h1": "Payments documentation",
       "lead": "Record what was collected. Split payment needs both legs on bills that require it.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/payments-software", "label": "Payments landing page" }],
+      "related": [
+        {
+          "path": "/payments-software",
+          "label": "Payments landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "Privacy",
-          "paragraphs": ["Payment ledgers are tenant data. They are not exported to this documentation site."]
+          "paragraphs": [
+            "Payment ledgers are tenant data. They are not exported to this documentation site."
+          ]
         }
       ]
     },
     {
       "path": "/docs/reports",
       "pageId": "docs-reports",
-      "title": "SugamFlow Docs – Reports",
+      "title": "SugamFlow Docs \u2013 Reports",
       "description": "Reports documentation: signed-in dashboards only. App /reports is not in the sitemap.",
       "h1": "Reports documentation",
       "lead": "Reports require authentication and a role that can open them.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/business-reports", "label": "Business reports landing page" }],
+      "related": [
+        {
+          "path": "/business-reports",
+          "label": "Business reports landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "Crawlers",
-          "paragraphs": ["robots.txt Disallow: /reports refers to the application, not this /docs/reports article."]
+          "paragraphs": [
+            "robots.txt Disallow: /reports refers to the application, not this /docs/reports article."
+          ]
         }
       ]
     },
     {
       "path": "/docs/ai",
       "pageId": "docs-ai",
-      "title": "SugamFlow Docs – AI",
+      "title": "SugamFlow Docs \u2013 AI",
       "description": "AI documentation: product capture, PO OCR and drafts. Review before save.",
       "h1": "AI documentation",
       "lead": "Assistive only. Plan flags and server health control availability.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/ai", "label": "AI landing page" }],
+      "related": [
+        {
+          "path": "/ai",
+          "label": "AI landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "Human review",
-          "paragraphs": ["Never treat an AI draft as a final clinical note or a posted GRN."]
+          "paragraphs": [
+            "Never treat an AI draft as a final clinical note or a posted GRN."
+          ]
         }
       ]
     },
     {
       "path": "/docs/school-management",
       "pageId": "docs-school-management",
-      "title": "SugamFlow Docs – School Management",
+      "title": "SugamFlow Docs \u2013 School Management",
       "description": "School ERP documentation: campus modules on the SugamFlow platform, not a shop POS.",
       "h1": "School management documentation",
       "lead": "School tenants use campus administration modules. Student records stay in the school tenant.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/school-management", "label": "School landing page" }],
+      "related": [
+        {
+          "path": "/school-management",
+          "label": "School landing page"
+        }
+      ],
       "sections": [
         {
           "heading": "Website CMS",
@@ -1438,18 +1964,25 @@
     {
       "path": "/docs/faq",
       "pageId": "docs-faq",
-      "title": "SugamFlow Docs – FAQ",
+      "title": "SugamFlow Docs \u2013 FAQ",
       "description": "Documentation FAQ pointing to the canonical public FAQ.",
       "h1": "Documentation FAQ",
       "lead": "The canonical question list lives on the public FAQ page so answers stay consistent.",
       "updated": "6 September 2026",
       "schema": "docs",
       "sitemap": true,
-      "related": [{ "path": "/faq", "label": "Public FAQ" }],
+      "related": [
+        {
+          "path": "/faq",
+          "label": "Public FAQ"
+        }
+      ],
       "sections": [
         {
           "heading": "See also",
-          "paragraphs": ["Open the public FAQ for the full question set used by search engines."]
+          "paragraphs": [
+            "Open the public FAQ for the full question set used by search engines."
+          ]
         }
       ]
     },
@@ -1457,22 +1990,36 @@
       "path": "/blog",
       "pageId": "blog",
       "title": "SugamFlow Knowledge Centre",
-      "description": "Short practical articles about pharmacy, lab, OPD, retail, GST billing, inventory and digital invoices — written from how SugamFlow actually works.",
+      "description": "Short practical articles about pharmacy, lab, OPD, retail, GST billing, inventory and digital invoices \u2014 written from how SugamFlow actually works.",
       "h1": "Knowledge centre",
       "lead": "A small set of useful articles. Quality over volume. These are not customer case studies with fake names.",
       "updated": "6 September 2026",
       "schema": "webpage",
       "sitemap": true,
       "related": [
-        { "path": "/blog/which-sugamflow-desk", "label": "Which SugamFlow desk to use" },
-        { "path": "/blog/what-is-pharmacy-management-software", "label": "What is pharmacy management software" },
-        { "path": "/blog/gst-billing-software", "label": "GST billing software" },
-        { "path": "/blog/inventory-management-software", "label": "Inventory management software" }
+        {
+          "path": "/blog/which-sugamflow-desk",
+          "label": "Which SugamFlow desk to use"
+        },
+        {
+          "path": "/blog/what-is-pharmacy-management-software",
+          "label": "What is pharmacy management software"
+        },
+        {
+          "path": "/blog/gst-billing-software",
+          "label": "GST billing software"
+        },
+        {
+          "path": "/blog/inventory-management-software",
+          "label": "Inventory management software"
+        }
       ],
       "sections": [
         {
           "heading": "Articles",
-          "paragraphs": ["Each article explains a problem Indian operators actually have, then how SugamFlow addresses it without inventing features."]
+          "paragraphs": [
+            "Each article explains a problem Indian operators actually have, then how SugamFlow addresses it without inventing features."
+          ]
         }
       ]
     },
@@ -1487,14 +2034,38 @@
       "schema": "article",
       "sitemap": true,
       "related": [
-        { "path": "/crm", "label": "CRM software" },
-        { "path": "/field-force", "label": "Field force management" },
-        { "path": "/billing", "label": "GST billing" },
-        { "path": "/inventory", "label": "Inventory" },
-        { "path": "/doctor-opd", "label": "Doctor OPD" },
-        { "path": "/automobile", "label": "Automobile workshop" },
-        { "path": "/school-management", "label": "School tenant" },
-        { "path": "/contact", "label": "Book a demo" }
+        {
+          "path": "/crm",
+          "label": "CRM software"
+        },
+        {
+          "path": "/field-force",
+          "label": "Field force management"
+        },
+        {
+          "path": "/billing",
+          "label": "GST billing"
+        },
+        {
+          "path": "/inventory",
+          "label": "Inventory"
+        },
+        {
+          "path": "/doctor-opd",
+          "label": "Doctor OPD"
+        },
+        {
+          "path": "/automobile",
+          "label": "Automobile workshop"
+        },
+        {
+          "path": "/school-management",
+          "label": "School tenant"
+        },
+        {
+          "path": "/contact",
+          "label": "Book a demo"
+        }
       ],
       "faq": [
         {
@@ -1569,13 +2140,19 @@
       "title": "What is Pharmacy Management Software? | SugamFlow",
       "description": "Pharmacy management software tracks medicines, batches, purchase, GST bills and expiry. How SugamFlow does that for Indian medical shops.",
       "h1": "What is pharmacy management software?",
-      "lead": "Pharmacy management software is staff software for a medicine counter: catalog, stock, purchase, billing, and expiry — not a public drug-price search engine.",
+      "lead": "Pharmacy management software is staff software for a medicine counter: catalog, stock, purchase, billing, and expiry \u2014 not a public drug-price search engine.",
       "updated": "6 September 2026",
       "schema": "article",
       "sitemap": true,
       "related": [
-        { "path": "/pharmacy-software", "label": "SugamFlow pharmacy software" },
-        { "path": "/medical-shop", "label": "Medical shop management software" }
+        {
+          "path": "/pharmacy-software",
+          "label": "SugamFlow pharmacy software"
+        },
+        {
+          "path": "/medical-shop",
+          "label": "Medical shop management software"
+        }
       ],
       "sections": [
         {
@@ -1608,7 +2185,12 @@
       "updated": "6 September 2026",
       "schema": "article",
       "sitemap": true,
-      "related": [{ "path": "/medical-shop", "label": "Medical shop product page" }],
+      "related": [
+        {
+          "path": "/medical-shop",
+          "label": "Medical shop product page"
+        }
+      ],
       "sections": [
         {
           "heading": "Must-haves",
@@ -1634,7 +2216,12 @@
       "updated": "6 September 2026",
       "schema": "article",
       "sitemap": true,
-      "related": [{ "path": "/pathology-lab", "label": "Pathology lab product page" }],
+      "related": [
+        {
+          "path": "/pathology-lab",
+          "label": "Pathology lab product page"
+        }
+      ],
       "sections": [
         {
           "heading": "Flow",
@@ -1654,13 +2241,18 @@
       "path": "/blog/doctor-opd-management-software",
       "pageId": "blog-doctor-opd",
       "title": "Doctor OPD Management Software | SugamFlow Blog",
-      "description": "OPD software should run queue, consultation and prescription for a clinic — not list patients on Google.",
+      "description": "OPD software should run queue, consultation and prescription for a clinic \u2014 not list patients on Google.",
       "h1": "Doctor OPD management software",
       "lead": "OPD software is a clinic desk. The public internet should learn that the product exists, not who sat in the waiting room.",
       "updated": "6 September 2026",
       "schema": "article",
       "sitemap": true,
-      "related": [{ "path": "/doctor-opd", "label": "Doctor OPD product page" }],
+      "related": [
+        {
+          "path": "/doctor-opd",
+          "label": "Doctor OPD product page"
+        }
+      ],
       "sections": [
         {
           "heading": "Desk work",
@@ -1680,7 +2272,12 @@
       "updated": "6 September 2026",
       "schema": "article",
       "sitemap": true,
-      "related": [{ "path": "/polyclinic", "label": "Polyclinic product page" }],
+      "related": [
+        {
+          "path": "/polyclinic",
+          "label": "Polyclinic product page"
+        }
+      ],
       "sections": [
         {
           "heading": "One tenant",
@@ -1694,13 +2291,18 @@
       "path": "/blog/retail-shop-management-software",
       "pageId": "blog-retail",
       "title": "Retail Shop Management Software | SugamFlow Blog",
-      "description": "Retail shop software needs GST invoices, stock and dues — the same spine grocery and electronics shops use on SugamFlow.",
+      "description": "Retail shop software needs GST invoices, stock and dues \u2014 the same spine grocery and electronics shops use on SugamFlow.",
       "h1": "Retail shop management software",
       "lead": "Most Indian counters need speed at billing and a stock number they can trust after closing.",
       "updated": "6 September 2026",
       "schema": "article",
       "sitemap": true,
-      "related": [{ "path": "/retail", "label": "Retail product page" }],
+      "related": [
+        {
+          "path": "/retail",
+          "label": "Retail product page"
+        }
+      ],
       "sections": [
         {
           "heading": "SugamFlow retail",
@@ -1720,7 +2322,12 @@
       "updated": "6 September 2026",
       "schema": "article",
       "sitemap": true,
-      "related": [{ "path": "/billing", "label": "SugamFlow GST billing" }],
+      "related": [
+        {
+          "path": "/billing",
+          "label": "SugamFlow GST billing"
+        }
+      ],
       "sections": [
         {
           "heading": "Inclusive tax",
@@ -1740,13 +2347,18 @@
       "path": "/blog/inventory-management-software",
       "pageId": "blog-inventory",
       "title": "Inventory Management Software | SugamFlow Blog",
-      "description": "Inventory software should post stock only after a human confirms GRN or a sale — OCR is a draft.",
+      "description": "Inventory software should post stock only after a human confirms GRN or a sale \u2014 OCR is a draft.",
       "h1": "Inventory management software",
       "lead": "Inventory software is a ledger of goods. Drafts from photos or PDFs are helpful only if they cannot post themselves.",
       "updated": "6 September 2026",
       "schema": "article",
       "sitemap": true,
-      "related": [{ "path": "/inventory", "label": "SugamFlow inventory" }],
+      "related": [
+        {
+          "path": "/inventory",
+          "label": "SugamFlow inventory"
+        }
+      ],
       "sections": [
         {
           "heading": "SugamFlow",
@@ -1766,7 +2378,12 @@
       "updated": "6 September 2026",
       "schema": "article",
       "sitemap": true,
-      "related": [{ "path": "/payments-software", "label": "Payments in SugamFlow" }],
+      "related": [
+        {
+          "path": "/payments-software",
+          "label": "Payments in SugamFlow"
+        }
+      ],
       "sections": [
         {
           "heading": "In SugamFlow",
@@ -1786,7 +2403,12 @@
       "updated": "6 September 2026",
       "schema": "article",
       "sitemap": true,
-      "related": [{ "path": "/billing", "label": "GST billing software" }],
+      "related": [
+        {
+          "path": "/billing",
+          "label": "GST billing software"
+        }
+      ],
       "sections": [
         {
           "heading": "Share path",

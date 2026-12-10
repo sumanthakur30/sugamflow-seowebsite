@@ -30,13 +30,14 @@
         <details class="sf-drop"><summary>Products</summary><div class="sf-drop__menu"><a href="/features">Features</a><a href="/crm">CRM</a><a href="/insurance">Insurance</a><a href="/ca-cs-practice">CA &amp; CS</a><a href="/billing">GST billing</a><a href="/inventory">Inventory</a></div></details>
         <details class="sf-drop"><summary>Solutions</summary><div class="sf-drop__menu"><a href="/medical-shop">Medical shop</a><a href="/pathology-lab">Pathology lab</a><a href="/polyclinic">Polyclinic</a><a href="/insurance">Insurance CRM</a><a href="/ca-cs-practice">CA &amp; CS Practice</a></div></details>
         <details class="sf-drop"><summary>Industries</summary><div class="sf-drop__menu" data-sf-industry-menu><a href="/retail">Retail</a><a href="/pharmacy-software">Pharmacy</a><a href="/grocery">Grocery</a><a href="/electronics">Electronics</a><a href="/restaurant">Restaurant</a><a href="/automobile">Automobile</a><a href="/insurance">Insurance</a><a href="/ca-cs-practice">CA &amp; CS</a><a href="/field-force">Field force</a><a href="/polyclinic">Clinics</a><a href="/pathology-lab">Laboratory</a><a href="/school-management">Schools</a></div></details>
-        <details class="sf-drop"><summary>Resources</summary><div class="sf-drop__menu"><a href="/docs">Docs</a><a href="/faq">FAQ</a><a href="/blog">Blog</a></div></details>
+        <details class="sf-drop"><summary>Resources</summary><div class="sf-drop__menu"><a href="/docs">Docs</a><a href="/faq">FAQ</a><a href="/blog">Blog</a><a href="/testimonials">Testimonials</a></div></details>
         <a href="/pricing">Pricing</a>
         <a href="/clients-partners">Clients</a>
         <a href="/about">About</a>
       </nav>
       <button class="sf-menu-btn" type="button" data-sf-menu aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
       <div class="sf-header__cta">
+        <a class="sf-btn sf-btn--ghost" href="https://wa.me/918800706662" rel="noopener noreferrer" target="_blank">WhatsApp</a>
         <a class="sf-btn sf-btn--ghost" href="/login">Sign in</a>
         <a class="sf-btn sf-btn--primary" href="/contact">Book a Demo</a>
       </div>
@@ -87,7 +88,7 @@
       <div class="sf-drop__menu">
         <a href="/docs">Documentation</a>
         <a href="/faq">FAQ</a>
-        <a href="/blog">Knowledge centre</a>
+        <a href="/blog">Knowledge centre</a><a href="/testimonials">Testimonials</a>
         <a href="/security">Security</a>
       </div>
     </details>
@@ -96,6 +97,7 @@
     <a href="/clients-partners">Clients &amp; Partners</a>
     <a href="/about">About</a>
     <a href="/contact">Contact</a>
+    <a class="sf-btn sf-btn--ghost" href="https://wa.me/918800706662" rel="noopener noreferrer" target="_blank">WhatsApp</a>
     <a class="sf-btn sf-btn--primary" href="/contact">Book a Demo</a>
   </div>
 
@@ -133,6 +135,27 @@
         <article class="sf-card"><span class="sf-ico">IN</span><h3>Existing login</h3><p>Sign in with outlet ID, username and password. Password reset stays on the login screen.</p></article>
       </div>
     </section>
+    <section class="sf-section">
+      <div class="sf-wrap">
+        <h2>Request a demo</h2>
+        <p>Uses the existing public enquiry API (<code>/api/v1/public/directory/enquiries</code>). It does not invent a second CRM lead endpoint or create a login.</p>
+        <form class="sf-card sf-lead-form" data-sf-lead data-source="CONTACT_DEMO" data-status="sf-contact-lead-status">
+          <label>I am enquiring as
+            <select name="kind" required>
+              <option value="CLIENT">A prospective client</option>
+              <option value="PARTNER">A prospective partner</option>
+            </select>
+          </label>
+          <label>Organization <input name="organizationName" required maxlength="160" autocomplete="organization"></label>
+          <label>Your name <input name="contactName" required maxlength="120" autocomplete="name"></label>
+          <label>Email <input name="email" type="email" required maxlength="160" autocomplete="email"></label>
+          <label>Phone <input name="phone" type="tel" maxlength="40" inputmode="tel" autocomplete="tel"></label>
+          <label>Message <textarea name="message" required maxlength="1000" rows="4" placeholder="Industry, city, and what you want to see in the demo"></textarea></label>
+          <button class="sf-btn sf-btn--primary" type="submit">Send demo request</button>
+        </form>
+        <p id="sf-contact-lead-status" role="status"></p>
+      </div>
+    </section>
     <div class="sf-wrap">
       <section class="sf-cta">
         <h2>Ready to bring your business into one flow?</h2>
@@ -155,7 +178,7 @@
       </div>
       <div><h3>Product</h3><a href="/features">Features</a><a href="/crm">CRM</a><a href="/insurance">Insurance</a><a href="/ca-cs-practice">CA &amp; CS</a><a href="/billing">Billing</a><a href="/inventory">Inventory</a><a href="/pricing">Pricing</a></div>
       <div><h3>Solutions</h3><a href="/medical-shop">Medical shop</a><a href="/doctor-opd">Doctor OPD</a><a href="/pathology-lab">Pathology</a><a href="/automobile">Automobile</a><a href="/insurance">Insurance CRM</a><a href="/ca-cs-practice">CA &amp; CS Practice</a><a href="/field-force">Field force</a></div>
-      <div><h3>Company</h3><a href="/about">About</a><a href="/blog/which-sugamflow-desk">Which desk to use</a><a href="/login">Sign in</a></div>
+      <div><h3>Company</h3><a href="/about">About</a><a href="/blog/which-sugamflow-desk">Which desk to use</a><a href="/testimonials">Testimonials</a><a href="/login">Sign in</a></div>
     </div>
     <div class="sf-wrap sf-offices" data-sf-offices>
       <article class="sf-office">
@@ -172,5 +195,6 @@
     <div class="sf-wrap sf-copy"><span>© 2026 SugamFlow ERP Solutions Pvt. Ltd.</span><nav class="sf-legal" aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav></div>
   </footer>
   <script src="/assets/branding/public-site.js" defer></script>
+  <script src="/assets/branding/lead-capture.js" defer></script>
 </body>
 </html>
