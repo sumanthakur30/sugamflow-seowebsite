@@ -149,6 +149,7 @@ function chromeNav(active) {
             <a href="/polyclinic">Polyclinic</a>
             <a href="/school-management">School ERP</a>
             <a href="/insurance">Insurance CRM</a>
+            <a href="/ca-cs-practice">CA &amp; CS Practice</a>
           </div>
         </details>
         <details class="sf-drop"><summary>Industries</summary>
@@ -164,6 +165,7 @@ function chromeNav(active) {
             <a href="/polyclinic">Clinics</a>
             <a href="/pathology-lab">Laboratory</a>
             <a href="/school-management">Schools</a>
+            <a href="/ca-cs-practice">CA &amp; CS</a>
           </div>
         </details>
         <details class="sf-drop"><summary>Resources</summary>
@@ -207,6 +209,7 @@ function chromeNav(active) {
         <a href="/polyclinic">Polyclinic</a>
         <a href="/school-management">School ERP</a>
         <a href="/insurance">Insurance CRM</a>
+        <a href="/ca-cs-practice">CA &amp; CS Practice</a>
       </div>
     </details>
     <details class="sf-drop">
@@ -223,6 +226,7 @@ function chromeNav(active) {
         <a href="/polyclinic">Clinics</a>
         <a href="/pathology-lab">Laboratory</a>
         <a href="/school-management">Schools</a>
+        <a href="/ca-cs-practice">CA &amp; CS</a>
       </div>
     </details>
     <details class="sf-drop">
@@ -444,8 +448,8 @@ function chromeFooter() {
         <a href="tel:+918800706662">+91 8800706662</a>
         <a href="mailto:career@sugamflow.com">career@sugamflow.com</a>
       </div>
-      <div><h3>Product</h3><a href="/features">Features</a><a href="/crm">CRM</a><a href="/insurance">Insurance</a><a href="/billing">Billing</a><a href="/inventory">Inventory</a><a href="/pricing">Pricing</a></div>
-      <div><h3>Solutions</h3><a href="/medical-shop">Medical shop</a><a href="/pharmacy-software">Pharmacy</a><a href="/doctor-opd">Doctor OPD</a><a href="/pathology-lab">Pathology</a><a href="/polyclinic">Polyclinic</a><a href="/school-management">School</a><a href="/insurance">Insurance CRM</a></div>
+      <div><h3>Product</h3><a href="/features">Features</a><a href="/crm">CRM</a><a href="/insurance">Insurance</a><a href="/ca-cs-practice">CA &amp; CS</a><a href="/billing">Billing</a><a href="/inventory">Inventory</a><a href="/pricing">Pricing</a></div>
+      <div><h3>Solutions</h3><a href="/medical-shop">Medical shop</a><a href="/pharmacy-software">Pharmacy</a><a href="/doctor-opd">Doctor OPD</a><a href="/pathology-lab">Pathology</a><a href="/polyclinic">Polyclinic</a><a href="/school-management">School</a><a href="/insurance">Insurance CRM</a><a href="/ca-cs-practice">CA &amp; CS Practice</a></div>
       <div><h3>Industries</h3><a href="/retail">Retail</a><a href="/automobile">Automobile</a><a href="/insurance">Insurance</a><a href="/field-force">Field force</a><a href="/blog/which-sugamflow-desk">Which desk to use</a></div>
       <div><h3>Company</h3><a href="/about">About</a><a href="/clients-partners">Clients &amp; Partners</a><a href="/blog">Knowledge centre</a><a href="/contact">Contact</a><a href="/careers">Careers</a><a href="/login">Sign in</a></div>
     </div>
@@ -453,6 +457,44 @@ function chromeFooter() {
     <div class="sf-wrap sf-copy"><span>© 2026 SugamFlow ERP Solutions Pvt. Ltd.</span><nav class="sf-legal" aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a></nav></div>
   </footer>
   <script src="/assets/branding/public-site.js" defer></script>`;
+}
+
+function renderCaCsMain(faqHtml, relatedHtml) {
+  const feats = [
+    { id: 'clients', label: 'Clients', title: 'Client Master and Client 360', text: 'Directory with status chips, search, and Add Client. Full-page Client 360 tabs cover Overview, Contacts, Services, Work, Compliance, Docs, Finance, Comms, and Timeline. Entity types and client status are first-class.' },
+    { id: 'dashboard', label: 'Dashboard', title: 'Firm health panels', text: 'Home shows Business, Client, Work, Compliance, and Financial panels with live counts where data exists — not a retail my-day sales board.' },
+    { id: 'work', label: 'Work', title: 'Assignments and catalogue', text: 'Practice work assignments (for example GSTR-3B jobs), service catalogue categories, and retainership subscriptions on clients.' },
+    { id: 'compliance', label: 'Compliance', title: 'Practice compliance surface', text: 'Practice compliance calendar items tied to the firm and clients. This is not the school CBSE compliance-service product.' },
+    { id: 'docs', label: 'Docs', title: 'Document vault', text: 'Authenticated document folders with upload, preview, and download. Public URLs are not exposed; access stays inside the signed-in CRM.' },
+    { id: 'invoices', label: 'Invoices', title: 'Practice GST invoices', text: 'Draft and manage practice invoices with GST lines, firm letterhead print/PDF, Bill To from the client, and payment recording when configured.' },
+    { id: 'honest', label: 'Honest limits', title: 'What this page does not claim', text: 'Full ROC/ITR filing automation, a production client portal with payments, and school compliance features are not marketed as live here. Portal and MIS surfaces exist as foundations or stubs and are labeled accordingly in product.' }
+  ]
+    .map(
+      (feat) =>
+        `<article class="sf-feat" id="${escapeHtml(feat.id)}"><span class="sf-feat__label">${escapeHtml(feat.label)}</span><h4>${escapeHtml(feat.title)}</h4><p>${escapeHtml(feat.text)}</p></article>`
+    )
+    .join('');
+  return `<div class="sf-wrap" style="padding-bottom:2.5rem">
+    <p class="sf-note">Features below are verified on the CA_CS_PRACTICE CRM template (crm-ui + crm-service). Screenshots show the signed-in product UI, not a mock marketing collage.</p>
+    <div class="sf-cta-row" style="margin:0 0 1.4rem">
+      <a class="sf-btn sf-btn--primary" href="#clients">Explore features</a>
+      <a class="sf-btn sf-btn--ghost" href="/contact">Book a Demo</a>
+      <a class="sf-btn sf-btn--ghost" href="mailto:career@sugamflow.com">Contact</a>
+      <a class="sf-btn sf-btn--ghost" href="https://wa.me/918800706662" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+    </div>
+    <div class="sf-shot-row" aria-label="Product screenshots">
+      <figure class="sf-shot">
+        <img src="/assets/marketing/ca-cs-practice-home.png" alt="SugamFlow CA and CS practice CRM home dashboard with firm health panels" width="1200" height="675" loading="lazy">
+        <figcaption>Practice home — firm health panels in the CRM desk</figcaption>
+      </figure>
+      <figure class="sf-shot">
+        <img src="/assets/marketing/ca-cs-practice-mobile.png" alt="SugamFlow CA and CS practice CRM on a mobile viewport" width="600" height="900" loading="lazy">
+        <figcaption>Same desk on a narrow viewport</figcaption>
+      </figure>
+    </div>
+    <div class="sf-feat-grid" style="margin-top:1.4rem">${feats}</div>
+    <main class="sf-article">${faqHtml}${relatedHtml}</main>
+  </div>`;
 }
 
 function renderInsuranceMain(faqHtml, relatedHtml) {
@@ -569,6 +611,10 @@ function renderPage(page) {
     heroKicker = 'INSURANCE CRM';
     const relatedHtml = `<nav class="sf-related" aria-label="Related pages"><h2>Related pages</h2><ul>${links.map((link) => `<li><a href="${escapeHtml(link.path)}">${escapeHtml(link.label)}</a></li>`).join('')}</ul></nav>`;
     mainInner = renderInsuranceMain(faq, relatedHtml);
+  } else if (page.path === '/ca-cs-practice') {
+    heroKicker = 'CA & CS PRACTICE';
+    const relatedHtml = `<nav class="sf-related" aria-label="Related pages"><h2>Related pages</h2><ul>${links.map((link) => `<li><a href="${escapeHtml(link.path)}">${escapeHtml(link.label)}</a></li>`).join('')}</ul></nav>`;
+    mainInner = renderCaCsMain(faq, relatedHtml);
   } else if (page.path === '/clients-partners') {
     heroKicker = 'DIRECTORY';
     mainInner = renderDirectoryMain(faq);
